@@ -12,6 +12,8 @@ def inline(t):
     t = re.sub(r'`(.+?)`', r'<code>\1</code>', t)
     # El dominio acaba en letra: el punto final de la frase («…hola@keinext.com.») queda fuera del enlace.
     t = re.sub(r'([\w.+-]+@[\w-]+(?:\.[\w-]+)+)', r'<a href="mailto:\1">\1</a>', t)
+    # La página de licencias (keinext.com/licencias, npm run licencias), enlazada desde las Condiciones.
+    t = t.replace('keinext.com/licencias', '<a href="/licencias/">keinext.com/licencias</a>')
     return t
 
 def md(texto):
