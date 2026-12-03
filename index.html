@@ -1,27 +1,26 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es-ES">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Keinext · Organiza viajes y planes en grupo sin caos</title>
-<meta name="description" content="La app para decidir y organizar planes en grupo: votad fechas y destino, montad el día a día y tened las reservas a mano. En español. Pruébala antes que nadie.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Keinext · La app para organizar viajes en grupo</title>
 <link rel="canonical" href="https://keinext.com/">
 <meta name="theme-color" content="#f9f6f4">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<!-- Vista previa al compartir (WhatsApp, Instagram, X, LinkedIn) -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Keinext">
 <meta property="og:locale" content="es_ES">
 <meta property="og:url" content="https://keinext.com/">
-<meta property="og:title" content="Keinext · Del ¿cuándo podéis? al plan cerrado">
-<meta property="og:description" content="La app para decidir y organizar planes en grupo. Sin perseguir a nadie. Pruébala antes que nadie.">
+<meta name="description" content="Votad fechas y destino, mirad quién viene y tened el día a día y las reservas a mano. La app para viajes en grupo, en iPhone y Android.">
+<meta property="og:title" content="Keinext · Del ¿cuándo podéis? al viaje cerrado">
+<meta property="og:description" content="La app para decidir y organizar viajes en grupo. Sin perseguir a nadie.">
 <meta property="og:image" content="https://keinext.com/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Keinext: del ¿cuándo podéis? al plan cerrado, con la pantalla de Inicio de la app">
+<meta property="og:image:alt" content="Keinext: del ¿cuándo podéis? al viaje cerrado, con la pantalla de Inicio de la app">
 <meta name="twitter:card" content="summary_large_image">
-<!-- Datos estructurados para buscadores e IA (schema.org). Las preguntas salen tal cual de la sección de preguntas frecuentes: si cambian allí, cambiarlas aquí -->
+<!-- Datos estructurados (schema.org). Las preguntas salen tal cual de las preguntas frecuentes: si cambian allí, cambiarlas aquí -->
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -54,7 +53,7 @@
    "operatingSystem": "iOS, Android",
    "applicationCategory": "TravelApplication",
    "inLanguage": "es-ES",
-   "description": "App para decidir y organizar en grupo viajes, despedidas y escapadas: votad fechas y destino, montad el día a día y tened las reservas y la maleta a mano.",
+   "description": "App para decidir y organizar viajes en grupo (viajes, despedidas, escapadas y puentes): votad fechas y destino, mirad quién viene y tened el día a día, las reservas y la maleta a mano.",
    "url": "https://keinext.com/",
    "image": "https://keinext.com/og.png",
    "publisher": {
@@ -64,7 +63,11 @@
     "@type": "Offer",
     "price": "0",
     "priceCurrency": "EUR"
-   }
+   },
+   "installUrl": [
+    "https://apps.apple.com/es/app/id6834369123",
+    "https://play.google.com/store/apps/details?id=com.keinext.app"
+   ]
   },
   {
    "@type": "FAQPage",
@@ -82,7 +85,7 @@
      "name": "¿Todo el grupo se tiene que bajar la app?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. Con el enlace pueden ver el plan sin cuenta. Para votar o proponer, sí necesitan la app."
+      "text": "No. Con el enlace, cualquiera ve el plan sin cuenta. Para votar y proponer, hace falta la app y una cuenta."
      }
     },
     {
@@ -98,7 +101,7 @@
      "name": "¿Y los gastos del viaje?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Ya puedes apuntar el precio de cada reserva y actividad, y si se paga a partes iguales o cada persona paga lo suyo. Repartir las cuentas y ver quién debe a quién llegará más adelante."
+      "text": "Ya puedes apuntar cuánto cuesta cada reserva y actividad y, en las reservas, si se paga a partes iguales o cada persona la suya. Repartir las cuentas y ver quién debe a quién llegará más adelante."
      }
     },
     {
@@ -106,7 +109,7 @@
      "name": "¿Para iPhone o Android?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Para los dos, desde el primer día."
+      "text": "Para los dos: está en el App Store y en Google Play."
      }
     },
     {
@@ -114,7 +117,7 @@
      "name": "¿Qué hacéis con mis datos?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Lo mínimo para que funcione, en servidores de la UE. No vendemos datos ni ponemos anuncios. Política de privacidad."
+      "text": "Guardamos lo mínimo para que funcione, en servidores de la UE. No vendemos datos y solo medimos cómo se usa la app si nos dejas. Todo, en la política de privacidad."
      }
     }
    ]
@@ -122,477 +125,398 @@
  ]
 }
 </script>
-<!-- Landing pública de Keinext (keinext.com). Origen del diseño: design/2026-11-10-landing-alta-fidelidad.html -->
 <style>
-/* Open Sans servida desde keinext.com (sin Google Fonts: las visitas no mandan su IP a Google) */
+/* VOICE: desenfadada y segura, como la app; mucho aire y movimiento con intención, nunca infantil.
+   IDEA: el móvil de Keinext es el hilo conductor (Kiosk, Tinker, Ctrl, Owner, Skydive): no cambia, cambia lo que lo rodea.
+   PICTURE: el móvil con pantallas reales de la 1.2.0 sobre paneles de Terracota y portadas reales.
+   COLOUR y TYPE: tokens de Keinext (tokens/keinext.tokens.json), solo modo claro; Open Sans 400 cursiva (citas) y 600–800.
+   LAYOUT: móvil primero a 390 px con margen 16; escenas fijas guiadas por el scroll a partir de 900 px. */
 @font-face{font-family:"Open Sans";font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fuentes/OpenSans_400Regular.ttf) format("truetype")}
 @font-face{font-family:"Open Sans";font-style:italic;font-weight:400;font-display:swap;src:url(/assets/fuentes/OpenSans_400Regular_Italic.ttf) format("truetype")}
 @font-face{font-family:"Open Sans";font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fuentes/OpenSans_600SemiBold.ttf) format("truetype")}
 @font-face{font-family:"Open Sans";font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fuentes/OpenSans_700Bold.ttf) format("truetype")}
 @font-face{font-family:"Open Sans";font-style:normal;font-weight:800;font-display:swap;src:url(/assets/fuentes/OpenSans_800ExtraBold.ttf) format("truetype")}
-/* Dirección: editorial y cálida. Tipografía enorme (Open Sans 800) contra cursiva fina (400),
-   un solo protagonista animado (el móvil con capturas reales) y pantallas de color para las frases clave. */
-:root{
-  /* tokens/keinext.tokens.json (solo modo claro, decisión del 20/10/2026) */
-  --brand:#cd7f67;          /* Color-Brand-Primary · solo marca sin texto */
-  --brand-300:#ebc2b6;      /* Terracota/300 */
-  --brand-dark:#9a513b;     /* Color-Button-Main · Terracota/700 */
-  --brand-lighter:#f8ece8;  /* Color-Brand-Lighter */
-  --brand-50:#fcf6f4;       /* Terracota/50 */
-  --brand-darker:#391e16;   /* Color-Brand-Darker · Terracota/950 */
-  --action:#d4722a;         /* Orange/500 */
-  --action-100:#fbf0e6;     /* Orange/100 */
-  --action-700:#a85520;     /* Orange/700 */
-  --sand:#f9f6f4;           /* Background-Sand */
-  --bg-main:#f9f9f9;        /* Color-Background-Main (fondo de la app) */
-  --white:#ffffff;
-  --error:#b3261e;          /* Color-Error-Main */
-  --success-light:#cad3c7;  /* Color-Success-Light · Green/200 */
-  --success-dark:#253024;   /* Color-Success-Dark · Green/900 */
-  --text:#2b2421;           /* Color-Text-Main */
-  --text-2:#605348;         /* Color-Text-Secondary */
-  --text-3:#776957;         /* Color-Text-Light */
-  --line:#e5e3dc;           /* Black/100 */
-  --sombra:0 30px 60px -20px rgba(57,30,22,.35),0 18px 36px -18px rgba(57,30,22,.25);
+:root{color-scheme:light;
+  --brand:#cd7f67;--brand-dark:#9a513b;--brand-darker:#391e16;--brand-lighter:#f8ece8;
+  --action:#d4722a;--sand:#f9f6f4;--bg-main:#f9f9f9;--white:#fff;
+  --text:#2b2421;--text-2:#605348;--text-3:#776957;--line:#e5e3dc;
+  --sombra:0 24px 48px -24px rgba(57,30,22,.45),0 8px 16px -8px rgba(57,30,22,.18);
   --f:"Open Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
-  --ease:cubic-bezier(.2,.7,.1,1);
-}
-*{box-sizing:border-box;margin:0}
-[hidden]{display:none!important} /* si no, .form-beta (grid) seguía visible al apuntarse */
-html{scroll-padding-top:80px;scroll-behavior:smooth}
-body{font-family:var(--f);color:var(--text);background:var(--sand);line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img{max-width:100%;display:block}
+  --ease:cubic-bezier(.2,.7,.1,1);--m:16px}
+*{box-sizing:border-box;min-width:0;margin:0}
+html{scroll-padding-top:80px}
+body{font:16px/1.55 var(--f);color:var(--text);background:var(--sand);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%}
 a{color:var(--brand-dark)}
-:focus-visible{outline:3px solid var(--action);outline-offset:3px;border-radius:4px}
-.wrap{max-width:1160px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-/* Cursiva = la voz del grupo / el matiz. Un solo estilo en toda la página: Text-Secondary sobre fondos claros
-   y Brand-Lighter sobre fondos oscuros (único cambio, por contraste). */
-.cita{font-style:italic;font-weight:400;letter-spacing:-.01em;color:var(--text-2)}
-.t-osc .cita,.color .cita,.color .rota,.roles-sec .cita,.final .cita{color:var(--brand-lighter)}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-/* Etiqueta de sección: un único estilo en toda la página (los párrafos de cada bloque la excluyen con :not(.eti)) */
-.eti{font-size:.75rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--brand-dark)}
-/* border:0 quita el borde por defecto de <button> (el «stroke» del botón del formulario) */
-.btn{font-family:inherit;border:0;cursor:pointer;-webkit-appearance:none;appearance:none;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border-radius:999px;background:var(--brand-dark);color:var(--white);font-weight:700;font-size:1rem;text-decoration:none;transition:transform .2s var(--ease),background .2s}
-.btn:hover{background:var(--brand-darker);transform:translateY(-1px)}
-.btn svg{width:18px;height:18px;transition:transform .2s var(--ease)}
-.btn:hover svg{transform:translateX(3px)}
-
-/* ── Móvil con capturas reales ───────────────────────────── */
-/* Marco con la proporción real: la pantalla interior mide exactamente 393:852, como los frames de Figma */
-.movil{position:relative;border-radius:44px;padding:9px;background:#1d1513;box-shadow:var(--sombra),inset 0 0 0 1.5px #4a3a35}
-.movil::after{content:"";position:absolute;top:18px;left:50%;transform:translateX(-50%);width:30%;height:22px;border-radius:999px;background:#1d1513;z-index:3}
-/* Capturas 1:1, sin recortes ni desplazamientos: la pantalla tiene la proporción del frame y la imagen la llena exacta */
-.pantalla{position:relative;width:100%;aspect-ratio:393/852;border-radius:36px;overflow:hidden;background:var(--bg-main)}
-.pantalla img{position:absolute;inset:0;width:100%;height:100%}
-
-/* ── 1 · Hero ─────────────────────────────────────────────── */
-.hero{position:relative;padding-top:32px;padding-bottom:64px;overflow:hidden;background:
-  radial-gradient(60% 40% at 85% 30%,rgba(205,127,103,.22),transparent 70%),
-  radial-gradient(50% 35% at 0% 90%,rgba(212,114,42,.10),transparent 70%),var(--sand)}
-.hero .logo{display:inline-flex;min-height:44px;align-items:center}
-.logotipo{height:26px;width:auto;aspect-ratio:141.8/24;color:var(--brand-darker)}
-/* Aire entre logo y titular (proximidad: el logo es la cabecera, no parte del titular) */
-.hero-grid{display:grid;gap:48px;margin-top:clamp(64px,11vh,128px)}
-@media (min-width:900px){.hero-grid{grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);align-items:center;gap:64px}}
-/* Titular en bloques que no se parten («Del», «¿cuándo podéis?», «al plan cerrado.»): nunca queda «al» solo.
-   Tamaño calculado para que «al plan cerrado.» (7,45 em) quepa: móvil 11,4vw (3 líneas), escritorio hasta 4,75rem (2 líneas). */
-.hero h1{font-size:max(2.25rem,11.4vw);line-height:.98;font-weight:800;letter-spacing:-.035em}
-.hero h1 .u{white-space:nowrap}
-@media (min-width:900px){.hero h1{font-size:min(4.75rem,6.4vw)}}
-.hero h1 .cita{display:inline-block}
-.hero h1 .fin{color:var(--brand-dark)}
-/* Regla de columnas: el titular y su texto comparten la misma columna; el ancho lo pone el contenedor, no cada texto */
-.hero-texto{max-width:44rem}
-.hero .sub{font-size:clamp(1.125rem,4.6vw,1.375rem);color:var(--text-2);margin-top:20px}
-.hero .cta{display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin-top:32px}
-.hero .cta small{font-size:.875rem;color:var(--text-3)}
-.escena{position:relative;width:min(300px,76vw);margin:0 auto}
-.escena .movil{transform-origin:50% 80%;will-change:transform}
-.flota{position:absolute;z-index:4;background:var(--white);border-radius:18px;box-shadow:var(--sombra);padding:10px 14px;font-size:.8125rem;line-height:1.3;will-change:transform}
-.flota b{display:block;font-size:.875rem}
-.f1{top:16%;left:-9%}
-.f2{bottom:20%;right:-8%;display:flex;gap:10px;align-items:center}
-.f2 .mini-av{display:flex}
-/* Avatares con iniciales, como el componente Avatar de la app */
-.f2 .mini-av i{width:28px;height:28px;border-radius:50%;border:2px solid var(--white);margin-left:-8px;background:var(--brand-dark);color:var(--white);font:normal 700 .6875rem/24px var(--f);text-align:center}
-.f2 .mini-av i.mas{background:var(--brand-lighter);color:var(--brand-dark);width:32px;border-radius:14px}
-.f2 .mini-av i:first-child{margin-left:0;background:var(--brand)}
-.f2 .mini-av i:nth-child(3){background:var(--action)}
-.ilu{position:absolute;z-index:5;width:84px;pointer-events:none}
-.ilu-1{top:-4%;right:-6%;width:88px}
-.ilu-2{bottom:4%;left:-8%;width:72px}
-.barra-voto{height:6px;border-radius:3px;background:var(--brand-lighter);margin-top:6px;overflow:hidden}
-.barra-voto i{display:block;height:100%;width:75%;background:var(--action);border-radius:3px}
-/* Entrada del hero: una sola secuencia al cargar (Cash App), ya visible si no hay movimiento */
-@media (prefers-reduced-motion:no-preference){
-  .entra{animation:entra .9s var(--ease) both}
-  .hero h1 .l1{animation-delay:.05s}.hero h1 .cita{animation:pop .7s .35s var(--ease) both}
-  .hero h1 .l3{animation-delay:.7s}.hero .sub{animation-delay:.9s}.hero .cta{animation-delay:1s}
-  .escena{animation:sube 1.2s .4s var(--ease) both}
-  .flota,.ilu{animation:flota 6s ease-in-out infinite alternate}
-  .f2{animation-delay:-2s}.ilu-2{animation-delay:-4s}
-  @keyframes entra{from{opacity:0;transform:translateY(24px)}}
-  @keyframes pop{from{opacity:0;transform:translateY(10px) rotate(-3deg) scale(.96)}}
-  @keyframes sube{from{opacity:0;transform:translateY(80px) rotate(4deg)}}
-  @keyframes flota{to{translate:0 -10px}}
-}
-.hero h1 span{display:inline-block}
-
-/* ── 2 · Pantalla de color (Structured) ───────────────────── */
-.color{background:var(--brand-dark);color:var(--white);height:400vh;height:400svh;position:relative}
-.color-fija{position:sticky;top:0;height:100vh;height:100svh;display:grid;place-items:center;text-align:center;overflow:hidden}
-.color h2{font-size:clamp(2.6rem,11vw,6.2rem);line-height:1;font-weight:800;letter-spacing:-.035em;text-wrap:balance}
-.color .rota{display:block;font-style:italic;font-weight:400;color:var(--brand-lighter);min-height:1.05em}
-.color .rota span{display:inline-block}
-@media (prefers-reduced-motion:no-preference){.color .rota span{animation:palabra .5s var(--ease) both}@keyframes palabra{from{opacity:0;transform:translateY(.4em);filter:blur(6px)}}}
-.color p{margin-top:24px;font-size:1.125rem;color:var(--brand-lighter);max-width:30ch;margin-inline:auto}
-/* Test con usuarios (11/11/2026): con los puntos en horizontal se intentaba deslizar de lado. Ahora el progreso va
-   en vertical, pegado al borde derecho, y abajo un «Sigue bajando» que desaparece en la última palabra. */
-.puntos{position:absolute;top:50%;right:max(14px,env(safe-area-inset-right,0px));transform:translateY(-50%);display:flex;flex-direction:column;gap:10px}
-.puntos i{width:6px;height:20px;border-radius:3px;background:rgba(248,236,232,.3);transition:background .3s,height .3s}
-.puntos i.on{background:var(--white);height:32px}
-/* En móvil, más discreto: es una pista, no un control (comentario de María, 11/11/2026) */
-@media (max-width:899px){.puntos{gap:6px;right:max(10px,env(safe-area-inset-right,0px))}.puntos i{width:3px;height:10px;border-radius:2px;background:rgba(248,236,232,.25)}.puntos i.on{height:18px;background:rgba(255,255,255,.85)}}
-.sigue{position:absolute;left:0;right:0;bottom:calc(28px + env(safe-area-inset-bottom,0px));margin:0 auto!important;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:.8125rem!important;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--brand-lighter);transition:opacity .3s}
-.sigue svg{width:22px;height:22px}
-.color.fin .sigue{opacity:0}
-@media (prefers-reduced-motion:no-preference){.sigue svg{animation:sigue 1.6s var(--ease) infinite}@keyframes sigue{50%{transform:translateY(5px)}}}
-@media (prefers-reduced-motion:reduce){.puntos,.sigue{display:none}}
+:focus-visible{outline:3px solid var(--action);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1200px;margin:0 auto;padding-inline:max(var(--m),env(safe-area-inset-left,0px))}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-/* Con «reducir movimiento», una sola pantalla con la frase completa */
-@media (prefers-reduced-motion:reduce){.color{height:auto}.color-fija{position:static;min-height:100svh}}
+.cita{font-style:italic;font-weight:400;letter-spacing:-.01em}
+h2{font-size:clamp(2rem,7.4vw,3.5rem);line-height:1.04;font-weight:800;letter-spacing:-.03em;text-wrap:balance}
+.lead{font-size:clamp(1.0625rem,4.2vw,1.25rem);color:var(--text-2);margin-top:16px;max-width:36rem}
+.nota{font-size:.8125rem;color:var(--text-3)}
 
-/* ── 3 · Fases ──────────────────────────────────────────────
-   Móvil y escritorio: una pantalla fija (sticky) con el móvil y el texto de la fase; el scroll de la sección
-   (4 pantallas) decide la fase, así texto, pantalla y stepper cambian siempre a la vez.
-   Móvil: el teléfono arriba y el texto debajo, todo centrado (comentario de María, 10/11/2026). Escritorio: texto a la izquierda y teléfono a la derecha. */
-.fases{background:var(--white);padding-top:96px}
-.fases-cab h2{font-size:clamp(2.2rem,9vw,4.4rem);line-height:1.02;font-weight:800;letter-spacing:-.03em;margin-top:12px;text-wrap:balance}
-.fases-scroll{height:400vh;height:400svh;position:relative}
-.fases-fija{position:sticky;top:0;height:100vh;height:100svh;display:flex;align-items:center;overflow:hidden;padding-top:56px}
-.raiz{display:grid;grid-template-rows:auto auto;justify-items:center;gap:20px;width:100%}
-/* Test con usuarios (11/11/2026): la barra horizontal bajo el móvil invitaba a deslizar de lado. Ahora hay un
-   índice vertical a la izquierda del móvil (cada número lleva a su fase) y un «Siguiente» bajo el texto:
-   sirve a quien baja con el dedo y a quien prefiere pulsar. */
-.lado-movil{display:grid;grid-template-columns:44px auto 44px;align-items:center;gap:12px}
-.lado-movil .movil{pointer-events:none}
-.fases-nav{list-style:none;padding:0;display:flex;flex-direction:column;gap:4px}
-/* Mismo lenguaje que el resto: número en estilo .eti y una barra vertical como la de «Decidid…» */
-.fases-nav button{width:44px;height:44px;display:flex;align-items:center;gap:8px;border:0;background:none;padding:0;cursor:pointer;font:800 .75rem var(--f);letter-spacing:.12em;color:var(--text-3);transition:color .3s}
-.fases-nav button::before{content:"";flex:none;width:4px;height:20px;border-radius:2px;background:var(--line);transition:background .3s,height .3s var(--ease)}
-.fases-nav .hecho{color:var(--text-2)}
-.fases-nav .hecho::before{background:var(--brand-lighter)}
-.fases-nav [aria-current]{color:var(--brand-dark)}
-.fases-nav [aria-current]::before{background:var(--brand-dark);height:32px}
-.fases-nav button:hover{color:var(--brand-dark)}
-.fases-sig{grid-area:2/1;justify-self:center;display:inline-flex;align-items:center;gap:6px;min-height:44px;margin-top:8px;padding:0 4px;border:0;background:none;cursor:pointer;font:700 1rem var(--f);color:var(--brand-dark)}
-.fases-sig svg{width:20px;height:20px}
-@media (prefers-reduced-motion:no-preference){.fases-sig svg{animation:sigue 1.6s var(--ease) infinite}}
-.lado-movil .movil{width:min(62vw,26svh);border-radius:32px;padding:7px}
-.lado-movil .movil::after{top:13px;height:16px}
-.lado-movil .pantalla{border-radius:26px}
-.capa{opacity:0;clip-path:inset(100% 0 0 0 round 26px);transition:clip-path .6s var(--ease),opacity .25s}
-.capa.on{opacity:1;clip-path:inset(0 0 0 0 round 26px)}
-/* Los 4 textos ocupan la misma celda: mide lo que el más largo y nada salta al cambiar */
-.pasos{display:grid;width:100%}
-.paso{grid-area:1/1;opacity:0;transform:translateY(16px);transition:opacity .4s var(--ease),transform .4s var(--ease);pointer-events:none}
-.paso.on{opacity:1;transform:none;pointer-events:auto}
-.paso-movil{display:none}
-.paso .tarj{max-width:30rem;margin-inline:auto;text-align:center}
-.paso h3{font-size:clamp(1.5rem,6vw,2.6rem);line-height:1.08;font-weight:800;letter-spacing:-.02em;margin:6px 0 10px;text-wrap:balance}
-.paso p:not(.eti){color:var(--text-2);font-size:1rem}
-@media (min-width:900px){
-  .raiz{grid-template-columns:1fr 1fr;grid-template-rows:auto;align-items:center;gap:64px}
-  .lado-movil{grid-column:2;grid-row:1;align-items:center}
-  .lado-movil .movil{width:min(300px,34vh);border-radius:44px;padding:9px}
-  .lado-movil .movil::after{top:18px;height:22px}
-  .lado-movil .pantalla{border-radius:36px}
-  .pasos{grid-column:1;grid-row:1}
-  .paso .tarj{margin-inline:0;text-align:left}
-  .paso p:not(.eti){font-size:1.0625rem}
-  /* En escritorio va abajo y centrado, en el mismo sitio que el «Sigue bajando» de «Decidid…» */
-  .fases-sig{position:absolute;left:50%;transform:translateX(-50%);bottom:calc(24px + env(safe-area-inset-bottom,0px));margin:0}
-}
-/* Sin movimiento: lista normal, cada fase con su pantalla, sin pantalla fija */
-@media (prefers-reduced-motion:reduce){
-  .fases-scroll{height:auto}
-  .fases-fija{position:static;height:auto;padding-block:40px}
-  .lado-movil,.fases-sig{display:none}
-  .pasos{gap:48px}
-  .paso{grid-area:auto;opacity:1;transform:none}
-  .paso-movil{display:block;width:min(240px,64vw);margin-bottom:20px}
-}
+/* Cabecera fija y botón de descarga */
+.barra{position:sticky;top:0;z-index:50;background:rgba(249,246,244,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transition:transform .35s var(--ease)}
+/* En móvil, nunca dos «Descargar» a la vez: al bajar se esconde la cabecera y aparece la píldora; al subir, al revés */
+@media (max-width:899px){.barra.oculta{transform:translateY(-100%)}.barra.oculta ~ main .puerta .texto{top:32px}.puerta .texto{transition:top .35s var(--ease)}}
+.barra .wrap{display:flex;align-items:center;justify-content:space-between;min-height:64px}
+.barra a.logo{display:inline-flex;align-items:center;min-height:44px}
+.logotipo{height:24px;width:auto;aspect-ratio:141.8/24;color:var(--brand-darker)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border-radius:999px;background:var(--brand-dark);color:var(--white);font:700 .9375rem/1 var(--f);text-decoration:none;transition:background .2s,transform .2s var(--ease)}
+.btn:hover{background:var(--brand-darker)}
+.btn:active{transform:scale(.97)}
 
-/* ── 4 · Mosaico ─────────────────────────────────────────── */
-.mosaico{padding-block:96px;background:var(--sand)}
-.mosaico h2{font-size:clamp(2.2rem,9vw,4.4rem);line-height:1.02;font-weight:800;letter-spacing:-.03em;margin-top:12px;text-wrap:balance}
-/* Títulos de sección: ocupan todo el ancho de su contenido (como las tarjetas de debajo) con reparto equilibrado de líneas */
+/* Insignias oficiales: tamaño y proporción sin tocar; la de Google trae su margen transparente */
+.tiendas{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
+.tiendas a{display:inline-flex;border-radius:10px;min-height:44px;align-items:center}
+/* flex:none y max-width:none: sin esto, la fila encogía la insignia de Google y la deformaba */
+.tiendas img{flex:none;max-width:none}
+.tiendas .apple img{height:48px;width:auto}
+.tiendas .google img{height:60px;width:auto;margin:-6px -6px} /* la insignia de Google trae margen transparente: a 60 px su caja negra mide 48, como la de Apple */
 
-.bento{display:grid;gap:14px;margin-top:40px}
-.tile{position:relative;border-radius:32px;padding:28px;overflow:hidden;min-width:0;display:flex;flex-direction:column;gap:24px}
-.tile h3{font-size:clamp(1.6rem,6vw,2.3rem);line-height:1.05;font-weight:800;letter-spacing:-.025em;text-wrap:balance}
-.tile p{font-size:1rem;margin-top:10px}
-.tile>div:first-child{max-width:30rem}
-.t-osc{background:var(--brand-darker);color:var(--white)}.t-osc p{color:var(--brand-300)}
-.t-ros{background:var(--brand-lighter)}.t-ros p,.t-bla p,.t-are p{color:var(--text-2)}
-.t-bla{background:var(--white)}
-.t-are{background:linear-gradient(160deg,#f4dcd4,var(--brand-50))}
-.recorte{border-radius:22px;overflow:hidden;box-shadow:var(--sombra);background:var(--white);max-width:340px;width:100%;align-self:center}
-.recorte img{width:100%;height:auto}
-.r-sorteo{aspect-ratio:393/430;position:relative}
-.r-sorteo img{position:absolute;left:0;top:-88%;width:100%}
-.aviso{display:flex;gap:12px;align-items:center;background:var(--white);border-radius:20px;padding:14px 16px;box-shadow:var(--sombra);max-width:360px}
-.aviso .av{flex:none;width:36px;height:36px;border-radius:50%;background:var(--brand-dark);color:var(--white);display:grid;place-items:center;font-weight:700}
-.aviso p{flex:1;margin:0;font-size:.9375rem;color:var(--text)!important}
-.aviso b{color:var(--brand-dark)}
-.enlace{display:flex;gap:12px;background:var(--white);border-radius:20px;padding:10px;box-shadow:var(--sombra);max-width:360px}
-/* Portada real del plan (la foto de la app), como sale en la vista previa del enlace */
-.enlace img{width:84px;height:84px;object-fit:cover;border-radius:12px;flex:none;display:block}
-.enlace div{display:flex;flex-direction:column;justify-content:center;font-size:.875rem;color:var(--text-2)}
-.enlace b{color:var(--text);font-size:1rem}
-.offline{background:var(--text);color:var(--white);border-radius:14px;padding:10px 14px;font-size:.875rem;max-width:360px}
-.filas{background:var(--white);border-radius:18px;padding:6px 14px;max-width:360px;box-shadow:var(--sombra)}
-.filas div{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:.9375rem}
-.filas div:last-child{border:0}
-.pdf{margin-left:auto;font-size:.6875rem;font-weight:700;padding:2px 8px;border-radius:6px;background:var(--brand-lighter);color:var(--brand-dark)}
-/* Ilustración 3D: en móvil va en el flujo, encima del título (absoluta se perdía en el borde); en escritorio, en la esquina */
-.tile .ilu3d{width:88px;height:auto}
-@media (min-width:900px){.tile .ilu3d{position:absolute;width:110px;right:16px;top:16px}}
-@media (min-width:900px){
-  .bento{grid-template-columns:repeat(6,1fr)}
-  .t-1{grid-column:span 4;grid-row:span 2;flex-direction:row;align-items:center}
-  .t-1>*{flex:1}
-  .t-2,.t-3{grid-column:span 2}
-  .t-4{grid-column:span 6;flex-direction:row;align-items:center}
-  .t-4>*{flex:1}
-}
-/* Entradas del mosaico: cada pieza hace su gesto una vez al aparecer */
+/* Móvil con pantallas reales (las de 902 pt llevan la barra de estado dibujada, como en las capturas de las tiendas) */
+.movil{position:relative;border-radius:46px;padding:9px;background:#1d1513;box-shadow:var(--sombra),inset 0 0 0 1.5px #4a3a35}
+.movil::after{content:"";position:absolute;top:19px;left:50%;translate:-50% 0;width:30%;height:22px;border-radius:999px;background:#1d1513;z-index:3}
+.pantalla{position:relative;aspect-ratio:440/956;border-radius:37px;overflow:hidden;background:var(--bg-main)}
+.pantalla img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+.pantalla .barra-ios{position:absolute;inset:0 0 auto;height:5.65%;display:flex;align-items:center;padding:0 9%;font:600 clamp(.5rem,1.6vw,.75rem)/1 var(--f);color:var(--text);background:var(--white);z-index:2}
+/* La barra de estado toma el fondo de la pantalla que tiene debajo (blanco o Background-Main) y lleva sus iconos: sin cortes entre la barra y la cabecera de la app */
+.pantalla .barra-ios.gris{background:var(--bg-main)}
+.pantalla .barra-ios::after{content:"";margin-left:auto;width:4.6em;height:.95em;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 68 12' fill='%232b2421'%3E%3Crect x='0' y='8' width='3' height='4' rx='1'/%3E%3Crect x='5' y='6' width='3' height='6' rx='1'/%3E%3Crect x='10' y='3' width='3' height='9' rx='1'/%3E%3Crect x='15' y='0' width='3' height='12' rx='1'/%3E%3Cpath d='M30 3.2a10 10 0 0 1 12 0l-1.4 1.6a7.8 7.8 0 0 0-9.2 0zM32.4 6a6 6 0 0 1 7.2 0l-1.5 1.7a3.6 3.6 0 0 0-4.2 0zM36 11.5l-2-2.2a3 3 0 0 1 4 0z'/%3E%3Crect x='46.5' y='.5' width='18' height='11' rx='3' fill='none' stroke='%232b2421' stroke-opacity='.4'/%3E%3Crect x='48' y='2' width='15' height='8' rx='1.8'/%3E%3Crect x='65.5' y='4' width='1.5' height='4' rx='.7' fill-opacity='.4'/%3E%3C/svg%3E") no-repeat right center/contain}
+.pantalla .conbarra{top:5.65%;height:94.35%}
+
+/* ── Hero (Owner: titular con parte que cambia; Kiosk: panel que se abre con forma de móvil) ── */
+.hero{text-align:center;--asoma:48px}
+@media (min-width:900px){.hero{--asoma:clamp(96px,14svh,150px)}}
+/* La primera pantalla es el hero entero y solo asoma la parte de arriba del móvil, que invita a bajar */
+.hero-txt{min-height:min(calc(100vh - 64px - var(--asoma)),760px);min-height:min(calc(100svh - 64px - var(--asoma)),760px);display:flex;flex-direction:column;justify-content:flex-start;padding-block:24px 16px}
+/* El titular manda en la primera pantalla y del móvil solo asoma una franja (48 px en móvil): invita a bajar sin robar protagonismo. Con tope de 760 px para que en pantallas muy altas no queden huecos */
+@media (min-width:900px){.hero-txt{min-height:calc(100svh - 64px - var(--asoma));justify-content:center;padding-block:24px 40px}}
+.hero h1{font-size:clamp(2.5rem,11.4vw,4.5rem);line-height:1.02;font-weight:800;letter-spacing:-.035em}
+@media (min-width:900px){.hero h1{font-size:clamp(3.5rem,5.6vw,5rem)}}
+.hero h1 .l1{display:block}.hero h1 .cita{white-space:nowrap}
+.rota{display:flex;flex-wrap:wrap;justify-content:center;align-content:center;column-gap:.24em;height:2.36em;line-height:1.16;overflow:hidden;/* altura con hueco para los rasgos que bajan (g, p, j): con 1.02 se cortaban */color:var(--brand-dark)}
+.rota span{display:inline-block;transform:translateY(110%);opacity:0;transition:transform .6s var(--ease),opacity .45s ease}
+.rota span.in{transform:none;opacity:1}
+.rota span.out{transform:translateY(-110%);opacity:0;transition-duration:.45s}
+@media (min-width:900px){.rota{height:1.24em;flex-wrap:nowrap}}
+/* Móvil: el subtítulo y las tiendas abajo, junto al móvil que asoma, y el titular centrado en el espacio que queda encima (mismo aire arriba y abajo) */
+@media (max-width:899px){.hero h1{margin-block:auto}}
+.hero .lead{margin:0 auto;padding-top:24px;font-size:clamp(1.125rem,4.6vw,1.375rem)}
+@media (min-width:900px){.hero .lead{margin-top:24px;padding-top:0}}
+.hero .tiendas{justify-content:center;margin-top:clamp(24px,4.5svh,40px)}
+/* Pausa discreta en la esquina del panel: objetivo de 44 px, círculo visible de 32 */
+.pausa{position:absolute;z-index:6;top:calc(12px * var(--k,1) + 8px);right:calc(var(--x) + 8px);width:44px;height:44px;display:grid;place-items:center;border:0;background:none;color:var(--white);cursor:pointer;border-radius:50%}
+.pausa span{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.16);transition:background .2s}
+.pausa:hover span{background:rgba(255,255,255,.28)}
+.pausa svg{width:12px;height:12px}
+.hero .nota{margin-top:8px}
+/* Empieza como tarjeta con margen y, al bajar, se abre hasta ocupar todo el ancho (--k va de 1 a 0) */
+/* Sin hacer scroll casi no hay fondo: el panel es una píldora justo detrás del móvil. Al bajar se abre (zoom) hasta ocupar todo el ancho (--k de 1 a 0). Las esquinas se quedan redondeadas (de 48 a 32 px) y la pausa viaja con el borde */
+.escenario{--fx:calc(min(150px,36vw) + 28px);--x:calc((50% - var(--fx)) * var(--k,1));--r:calc(32px + 16px * var(--k,1));clip-path:inset(calc(12px * var(--k,1)) var(--x) 0 var(--x) round var(--r));position:relative;margin:0;height:clamp(420px,112vw,620px);background:radial-gradient(80% 70% at 50% 0%,#b8684f,var(--brand-dark) 60%,#7c3f2d);overflow:hidden}
+@media (min-width:900px){.escenario{height:600px}}
+.escenario .movil{position:absolute;left:50%;top:32px;width:min(300px,72vw);translate:-50% 0}
+.chip{position:absolute;z-index:4;display:flex;align-items:center;gap:8px;background:var(--white);border-radius:16px;padding:8px 16px;box-shadow:0 8px 20px -10px rgba(57,30,22,.5);font-size:.8125rem;line-height:1.3;text-align:left}
+.chip b{display:block;font-size:.875rem}
+.avs{display:flex}.avs i{width:28px;height:28px;border-radius:50%;border:2px solid var(--white);margin-left:-8px;background:var(--brand-dark);color:var(--white);font:normal 700 .6875rem/24px var(--f);text-align:center}
+.avs i:first-child{margin-left:0;background:var(--brand)}.avs i:nth-child(3){background:var(--action)}
+.barra-voto{height:6px;border-radius:3px;background:var(--brand-lighter);margin-top:4px;overflow:hidden;width:120px}
+.barra-voto i{display:block;height:100%;width:70%;background:var(--action);border-radius:3px}
+
+/* ── Problema (Ctrl: el texto se tiñe al bajar) ── */
+/* Una sola frase, enorme: el 300 cuenta al bajar y las palabras se tiñen (Ctrl). Los detalles del lío los cuenta el chat de la escena siguiente */
+.tinta{font-size:clamp(2.25rem,10vw,4.5rem);line-height:1;font-weight:800;letter-spacing:-.04em;max-width:11em;text-wrap:balance}
+.tinta .n{font-variant-numeric:tabular-nums;color:var(--brand-dark);display:inline-block;min-width:1.72em;text-align:right}
+.tinta .w{color:var(--text-3);transition:color .3s}
+.tinta .w.on,.sin-js .tinta .w{color:var(--text)}
+.dato{display:flex;align-items:baseline;gap:12px;margin-top:24px;padding-top:16px;border-top:1px solid var(--line);max-width:30rem;text-align:left}
+.dato p{font-size:.9375rem;line-height:1.4}
+.dato strong{flex:none;white-space:nowrap;font-size:clamp(2.25rem,9vw,3.5rem);font-weight:800;letter-spacing:-.04em;line-height:1;color:var(--brand-dark)}
+
+/* ── Puerta (Tinker: zoom a la pantalla; el chat se convierte en Keinext) ── */
+.puerta{position:relative;height:300vh}
+/* El problema y la solución comparten escena: el móvil del chat ya está ahí mientras se lee la frase (Tinker, Ctrl), sin huecos entre secciones */
+.puerta .fijo{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:grid;place-items:center;background:var(--sand)}
+.puerta .fondo{position:absolute;inset:0;background:var(--brand-dark);opacity:0}
+.puerta .movil{position:relative;width:min(280px,64vw,calc((100svh - 180px) * .46));will-change:transform;z-index:2}
+/* Chat de grupo ilustrativo, con el aspecto de una app de mensajería (colores propios de ese tipo de app, no de Keinext, a propósito) */
+.chat{position:absolute;inset:0;background:#efeae2;display:flex;flex-direction:column;font-size:clamp(.5625rem,2.3vw,.75rem);line-height:1.3;text-align:left;color:#111b21}
+.chat .sb{height:6.5%;flex:none;display:flex;align-items:center;padding:0 9%;font-weight:600;background:#f6f6f6}
+.chat .cab{flex:none;display:flex;align-items:center;gap:6px;padding:4px 8px 6px;background:#f6f6f6;border-bottom:1px solid #e3e3e3}
+.chat .cab svg{width:14px;height:14px;flex:none;color:#3b4a54}
+.chat .cab .av{width:26px;height:26px;border-radius:50%;flex:none;display:grid;place-items:center;font-size:13px;background:#c9d6df}
+.chat .cab .nom{flex:1;min-width:0}
+.chat .cab b{display:block;font-size:1.05em}
+.chat .cab small{display:block;color:#667781;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chat .hilo{flex:1;display:flex;flex-direction:column;gap:4px;padding:8px 6%;overflow:hidden}
+.chat .dia{align-self:center;background:#fff;color:#54656f;border-radius:6px;padding:2px 8px;font-size:.85em;box-shadow:0 1px .5px rgba(11,20,26,.13)}
+.chat .sinleer{align-self:stretch;text-align:center;background:rgba(255,255,255,.6);color:#54656f;padding:2px;font-size:.85em}
+.bur{position:relative;max-width:82%;background:#fff;border-radius:8px;padding:4px 8px 14px;box-shadow:0 1px .5px rgba(11,20,26,.13);align-self:flex-start}
+.bur b{display:block;font-size:.9em}
+.bur .h{position:absolute;right:6px;bottom:2px;font-size:.75em;color:#667781}
+.bur.yo{align-self:flex-end;background:#d9fdd3}
+.c1{color:#c2185b}.c2{color:#1f7aec}.c3{color:#b8860b}.c4{color:#00796b}.c5{color:#6a1b9a}
+.encuesta{min-width:72%}
+.encuesta div{display:flex;justify-content:space-between;border-top:1px solid #e9edef;padding-top:3px;margin-top:3px}
+.chat .escribe{flex:none;display:flex;gap:6px;align-items:center;padding:6px 8px 10%;background:#f6f6f6}
+.chat .escribe span{flex:1;font-size:1em;background:#fff;border-radius:999px;padding:5px 10px;color:#8696a0}
+.chat .escribe i{width:24px;height:24px;border-radius:50%;background:#1daa61;flex:none}
+.suelta.bur{padding-bottom:6px}
+/* En móvil no hay sitio a los lados del móvil: el lío ya lo cuenta el chat */
+@media (max-width:599px){.suelta{display:none}}
+.puerta .keinext{opacity:0}
+.suelta{position:absolute;z-index:1;max-width:min(230px,60vw);font-size:clamp(.875rem,1.2vw,1rem);padding:8px 14px;box-shadow:0 8px 20px -12px rgba(57,30,22,.45);line-height:1.35;max-width:230px;text-align:left;will-change:transform,opacity}
+/* En móvil: el texto arriba y el móvil baja hasta quedar claramente cortado por abajo, sin que se pisen */
+.puerta .texto{position:absolute;z-index:4;left:var(--m);right:var(--m);top:88px;text-align:left;color:var(--white);opacity:0}
+.puerta .antes{color:var(--text);opacity:1}
+.puerta .despues h2{font-size:clamp(2.25rem,10vw,4.5rem);line-height:1;letter-spacing:-.04em}
+.puerta .despues p{color:var(--brand-lighter);margin:16px 0 0;max-width:28rem}
+@media (min-width:900px){.puerta .texto{left:max(var(--m),calc((100% - 1200px) / 2 + var(--m)));right:auto;top:50%;translate:0 -50%;max-width:min(40vw,34rem)}}
+
+/* ── Funcionalidades (Skydive: un marco por funcionalidad; Kiosk: lista fija y entorno que cambia) ── */
+.rasgos{padding:96px 0 32px}
+.rasgos-cab{margin-bottom:48px}
+.rasgo{display:grid;gap:24px;padding-bottom:64px}
+/* Móvil: la cabecera de la sección, grande y suelta; cada funcionalidad, una tarjeta propia (texto arriba y su pantalla abajo), para que se lea qué es título de sección y qué es bloque */
+.rasgos-cab h2{font-size:clamp(2.5rem,11vw,3.5rem)}
+.rasgos:not(.fijo) .rasgo{gap:0;padding:0;margin-bottom:16px;background:var(--white);border:1px solid var(--line);border-radius:28px;overflow:hidden}
+.rasgos:not(.fijo) .rasgo .txt{padding:24px 24px 20px}
+.rasgos:not(.fijo) .rasgo h3{font-size:1.375rem}
+.rasgos:not(.fijo) .rasgo p{font-size:1rem;margin-top:4px}
+.rasgos:not(.fijo) .rasgo .panel{border-radius:0;height:clamp(360px,92vw,480px)}
+/* Móvil: carrusel tipo historias. Se desliza de lado, avanza solo cada 5 s mientras está a la vista (se para al tocar) y asoma la siguiente tarjeta */
+.rasgos:not(.fijo) .lista{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1 * var(--m));padding-inline:var(--m);scroll-padding-inline:var(--m);scrollbar-width:none;overscroll-behavior-x:contain}
+.rasgos:not(.fijo) .lista::-webkit-scrollbar{display:none}
+.rasgos:not(.fijo) .rasgo{flex:0 0 88%;scroll-snap-align:start;margin-bottom:0;display:flex;flex-direction:column}
+/* El carrusel iguala la altura de las tarjetas: la foto crece hasta el borde de abajo (a sangre) en vez de dejar una franja blanca */
+.rasgos:not(.fijo) .rasgo .panel{flex:1 0 auto}
+.rasgos:not(.fijo) .rasgo .movil{transform:translateY(32px);transition:transform .7s var(--ease)}
+.rasgos:not(.fijo) .rasgo.on .movil{transform:none}
+@media (prefers-reduced-motion:no-preference){.rasgo.on .panel>img.foto{animation:acerca 9s ease-out both}}
+@keyframes acerca{from{scale:1.12}}
+.segs{display:flex;gap:4px;margin-bottom:16px}
+.segs i{flex:1;height:4px;border-radius:2px;background:var(--line);overflow:hidden}
+.segs i::after{content:"";display:block;height:100%;width:100%;background:var(--brand-dark);transform:scaleX(0);transform-origin:left}
+.segs i.hecho::after{transform:none}
+.segs i.on::after{transform:none}
+.segs.corre i.on::after{animation:llena 5s linear both}
+@keyframes llena{from{transform:scaleX(0)}}
+.ctrl{display:flex;justify-content:space-between;align-items:center;margin-top:16px}
+.ctrl .num{font-size:.875rem;font-weight:700;color:var(--text-3);font-variant-numeric:tabular-nums}
+.ctrl div{display:flex;gap:8px}
+.ctrl button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--white);color:var(--text);display:grid;place-items:center;cursor:pointer}
+.ctrl button:disabled{opacity:.35;cursor:default}
+.ctrl svg{width:18px;height:18px}
+.rasgos.fijo .segs,.rasgos.fijo .ctrl{display:none}
+.rasgo h3{font-size:clamp(1.5rem,5.6vw,2rem);font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.rasgo p{color:var(--text-2);margin-top:8px;max-width:28rem;font-size:1.0625rem}
+.panel{position:relative;height:clamp(400px,108vw,560px);border-radius:28px;overflow:hidden;background:var(--brand-darker)}
+.panel>img.foto{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.panel::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(57,30,22,.05),rgba(57,30,22,.35))}
+.panel .movil{position:absolute;left:50%;top:40px;width:min(270px,64vw);translate:-50% 0;z-index:2}
+.ilu{position:absolute;z-index:4;width:112px;aspect-ratio:1;pointer-events:none}
+.ilu img{position:absolute;inset:0;width:100%;height:100%}
+.ilu.der{right:max(16px,calc(50% - 250px));top:56%}
+.ilu.izq{left:max(8px,calc(50% - 250px));top:30%}
+.panel .chip{z-index:5;padding:8px 16px 8px 8px}
+.chip .ilu{position:relative;width:56px;flex:none}
+.panel .chip.der{right:max(8px,calc(50% - 260px));top:24%}
+.panel .chip.izq{left:max(8px,calc(50% - 260px));top:62%}
+.wifi{width:20px;height:20px;color:var(--text-2)}
+/* Modo escena fija (escritorio con movimiento): lista a la izquierda, todo el resto se funde en su sitio */
+.rasgos.fijo{padding-bottom:0}
+.rasgos.fijo .pista{height:calc(var(--n) * 70vh + 100vh)}
+.rasgos.fijo .escena{position:sticky;top:64px;height:calc(100vh - 64px);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center}
+.rasgos.fijo .indice{display:block}
+.indice{display:none;list-style:none;padding:0}
+/* Índice pulsable (escritorio): cada fila lleva a su funcionalidad y la activa muestra cuánto falta para la siguiente, como una historia */
+.indice li{position:relative}
+.indice button{all:unset;box-sizing:border-box;display:block;width:100%;min-height:44px;padding:8px 0 10px;font-size:1.25rem;font-weight:700;line-height:1.2;color:var(--text-3);cursor:pointer;transition:color .3s,transform .4s var(--ease)}
+.indice button:hover{color:var(--text-2)}
+.indice button:focus-visible{outline:3px solid var(--action);outline-offset:2px;border-radius:8px}
+.indice li.on button{color:var(--text);transform:translateX(12px)}
+.indice li::after{content:"";position:absolute;left:32px;right:0;bottom:2px;height:2px;border-radius:1px;background:var(--brand-dark);transform-origin:left;transform:scaleX(var(--pr,0));opacity:0;transition:opacity .3s}
+.indice li.on::after{opacity:1}
+.indice button::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--brand-dark);margin-right:12px;vertical-align:middle;opacity:0;transition:opacity .3s}
+.indice li.on button::before{opacity:1}
+.rasgos.fijo .izq-col{display:flex;flex-direction:column;gap:32px}
+.rasgos.fijo .textos{display:none}
+/* La descripción se abre debajo de su funcionalidad (acordeón), pegada a su título: nada de texto suelto bajo la lista */
+.indice .desc{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s var(--ease),opacity .3s;opacity:0}
+.indice .desc>p{overflow:hidden;padding-left:32px;color:var(--text-2);font-size:1rem;line-height:1.5;max-width:28rem}
+.indice li.on .desc{grid-template-rows:1fr;opacity:1}
+.indice li.on .desc>p{padding-bottom:16px}
+.rasgos.fijo .lista{position:relative;height:min(600px,calc(100vh - 112px))}
+.rasgos.fijo .rasgo{position:absolute;inset:0;padding:0;display:block;pointer-events:none}
+.rasgos.fijo .rasgo .txt{display:none}
+.rasgos.fijo .rasgo .panel{height:100%;opacity:0;transition:opacity .5s ease}
+.rasgos.fijo .rasgo.on .panel{opacity:1}
+.rasgos.fijo .rasgo .movil{transform:translateY(16px);transition:transform .6s var(--ease)}
+.rasgos.fijo .rasgo.on .movil{transform:none}
+.rasgos.fijo .textos .txt{position:absolute;inset:0 auto auto 0;opacity:0;transform:translateY(12px);transition:opacity .4s,transform .5s var(--ease)}
+.rasgos.fijo .textos .txt.on{opacity:1;transform:none}
+.rasgos.fijo .textos h3{display:none}
+/* Ilustraciones 3D por capas: en reposo, el dibujo original; al entrar, cada pieza con su gesto, una vez */
 @media (prefers-reduced-motion:no-preference){
-  .js .anima{opacity:0;transform:translateY(28px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
-  .js .anima.in{opacity:1;transform:none}
-  .js .t-2 .aviso{transform:translateX(-30px) rotate(-2deg)}
-  .js .t-2.in .aviso{transform:rotate(-2deg);transition:transform .8s .2s var(--ease)}
-  .js .t-3 .enlace{transform:translateY(20px) rotate(2deg)}
-  .js .t-3.in .enlace{transform:rotate(2deg);transition:transform .8s .2s var(--ease)}
-  .js .t-4 .offline{transform:translateY(-16px);opacity:0}
-  .js .t-4.in .offline{transform:none;opacity:1;transition:all .6s .3s var(--ease)}
+  .on .ruleta .disco{animation:gira 2.6s cubic-bezier(.15,.6,.1,1) .3s both}
+  .on .ruleta .flecha{animation:tiembla .25s ease-in-out 2.6s 3}
+  .on .mapa .pin{animation:cae .7s cubic-bezier(.3,1.4,.5,1) both}
+  .on .mapa .p2{animation-delay:.25s}.on .mapa .p3{animation-delay:.5s}.on .mapa .band{animation:cae .7s .75s cubic-bezier(.3,1.4,.5,1) both}
+  .on .saludo .mano{transform-origin:62% 88%;animation:saluda 1.2s ease-in-out .2s both}
+  .on .saludo .onda{animation:late 1.2s ease-out .4s both}
+  .on .exito .check{animation:pop .5s cubic-bezier(.3,1.6,.5,1) .5s both}
+  .on .exito .avion{animation:vuela 1.2s var(--ease) .2s both}
+  .on .exito .conf{animation:sale .9s var(--ease) both;animation-delay:calc(.6s + var(--i) * 40ms)}
+  .on .chip{animation:sube .6s var(--ease) .5s both}
 }
-
-/* Títulos de sección: un solo estilo en toda la página. En escritorio ocupan 7 de 12 columnas (≈58 %) y el mismo
-   tamaño, estén en un bloque a todo el ancho o en una columna; la cursiva va en línea, sin saltos forzados. */
-:is(.sec-h2,.fases-cab h2,.mosaico h2,.problema h2){text-wrap:balance}
-@media (min-width:900px){
-  :is(.sec-h2,.fases-cab h2,.mosaico h2,.problema h2){font-size:clamp(2.8rem,4.4vw,4.25rem);line-height:1.02;max-width:58%}
-  :is(.faq-grid,.marcas-grid,.final-grid,.problema-grid) :is(.sec-h2,h2){max-width:none}
-}
-
-/* ── Barra compacta: aparece al dejar atrás el CTA del hero y se esconde si se ve otro CTA ── */
-.barra{position:fixed;top:0;left:0;right:0;z-index:20;padding-top:env(safe-area-inset-top,0px);background:var(--sand);border-bottom:1px solid var(--line);transform:translateY(-100%);visibility:hidden;transition:transform .3s var(--ease),visibility 0s .3s}
-.barra.visible{transform:none;visibility:visible;transition:transform .3s var(--ease)}
-.barra .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-.barra .logotipo{height:22px}
-.btn-sm{min-height:44px;padding:0 18px;font-size:.9375rem}
-@media (prefers-reduced-motion:reduce){.barra,.barra.visible{transition:none}}
-.apuntado .barra .btn{display:none} /* ya se ha apuntado: la barra no vuelve a pedírselo */
-
-/* ── Problema ─────────────────────────────────────────────── */
-.problema{padding-block:96px;background:var(--white)}
-.problema-grid{display:grid;gap:48px;align-items:center}
-.problema h2,.sec-h2{font-size:clamp(2.2rem,9vw,4.4rem);line-height:1.02;font-weight:800;letter-spacing:-.03em;margin-top:12px;text-wrap:balance}
-.dolores{list-style:none;padding:0;display:grid;gap:14px;margin-top:28px}
-.dolores li{display:flex;gap:14px;align-items:flex-start;font-size:1.0625rem;color:var(--text-2)}
-.dolores li::before{content:"✕";flex:none;width:28px;height:28px;border-radius:50%;background:var(--brand-lighter);color:var(--brand-dark);font-weight:800;display:grid;place-items:center;font-size:.8125rem}
-.cifra{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:end;margin-top:36px;padding-top:24px;border-top:1px solid var(--line)}
-.cifra strong{font-size:clamp(4rem,18vw,6.5rem);font-weight:800;line-height:.85;letter-spacing:-.04em;color:var(--brand-dark)}
-.cifra span{font-size:1.125rem;line-height:1.35;padding-bottom:6px}
-.fuente{font-size:.8125rem;color:var(--text-3);margin-top:8px}
-/* Chat de grupo genérico (sin marca de ninguna app de mensajería), dentro del mismo marco de móvil */
-.chat-movil{width:min(300px,78vw);margin-inline:auto}
-.chat-pantalla{position:absolute;inset:0;display:flex;flex-direction:column;background:var(--sand);font-size:.875rem}
-.chat-cab{display:flex;gap:10px;align-items:center;padding:48px 14px 10px;background:var(--white);border-bottom:1px solid var(--line)}
-.chat-cab .av{width:34px;height:34px;border-radius:50%;background:var(--brand-lighter);display:grid;place-items:center}
-.chat-cab b{display:block;font-size:.9375rem}.chat-cab span{font-size:.75rem;color:var(--text-3)}
-.chat-hilo{display:flex;flex-direction:column;gap:8px;padding:12px;overflow:hidden}
-.sinleer{align-self:center;font-size:.6875rem;font-weight:700;background:var(--white);color:var(--text-2);border-radius:999px;padding:3px 10px}
-.msg{max-width:84%;padding:7px 11px;border-radius:14px 14px 14px 4px;background:var(--white);line-height:1.3}
-.msg i{display:block;font-style:normal;font-size:.6875rem;font-weight:700;color:var(--brand-dark)}
-.msg.yo{align-self:flex-end;border-radius:14px 14px 4px 14px;background:var(--brand-lighter)}
-.encuesta{background:var(--white);border-radius:14px;padding:9px 11px;max-width:84%}
-.encuesta b{display:block;margin-bottom:4px}
-.op{display:flex;justify-content:space-between;padding:3px 0;border-top:1px solid var(--line)}
 @media (prefers-reduced-motion:no-preference){
-  .js .chat-hilo>*{opacity:0;transform:translateY(10px);transition:opacity .4s var(--ease),transform .4s var(--ease)}
-  .js .chat-hilo.in>*{opacity:1;transform:none}
-  .js .chat-hilo.in>*:nth-child(2){transition-delay:.15s}.js .chat-hilo.in>*:nth-child(3){transition-delay:.3s}
-  .js .chat-hilo.in>*:nth-child(4){transition-delay:.45s}.js .chat-hilo.in>*:nth-child(5){transition-delay:.6s}.js .chat-hilo.in>*:nth-child(6){transition-delay:.9s}
+  /* Como en la app (IlustracionPorCapas): la campana se balancea desde la argolla y el badajo, delante, la sigue 70 ms después en sentido contrario */
+  .on .campana .grupo-c{transform-origin:50% 8%;animation:mece 1.4s ease-in-out .2s both}
+  .on .campana .badajo{transform-origin:50% 76%;animation:contra 1.4s ease-in-out .27s both}
+  /* Maleta de error, como en la app (MaletaDeError): llega cerrada, se hincha y tiembla, ¡pum! (0,95 s), se abre de golpe sobre la bisagra y la ropa sale disparada de la boca */
+  .on .reventar{transform-origin:50% 90%;animation:tiembla3 .44s ease-in-out .45s both}
+  .on .reventar .cerrada{transform-origin:50% 87%;animation:hincha 1.04s linear both}
+  .on .reventar .base{transform-origin:50% 90%;animation:pumBase .39s ease-out .95s both}
+  .on .reventar .tapa{transform-origin:44% 56%;animation:abreTapa .52s ease-out .95s both}
+  .on .reventar .ropa{animation:vuelaRopa .88s cubic-bezier(.2,.7,.3,1) both;animation-delay:calc(.99s + var(--i) * 50ms)}
+}
+@keyframes mece{0%,100%{rotate:0deg}18%{rotate:12deg}40%{rotate:-9deg}62%{rotate:6deg}82%{rotate:-3deg}}
+@keyframes contra{0%,100%{rotate:0deg}18%{rotate:-16deg}40%{rotate:14deg}62%{rotate:-9deg}82%{rotate:4deg}}
+.campana .grupo-c{position:absolute;inset:0}.campana .grupo-c img{position:absolute;inset:0;width:100%;height:100%}
+.reventar .cerrada{opacity:0}
+.reventar .r1{--i:0;--dx:-20.2%;--dy:36.3%;--g:160deg;transform-origin:72% 27.2%}
+.reventar .r2{--i:1;--dx:23.5%;--dy:45.7%;--g:-160deg;transform-origin:28.3% 17.8%}
+.reventar .r3{--i:2;--dx:23.8%;--dy:-24.8%;--g:-160deg;transform-origin:28% 88.3%}
+@keyframes tiembla3{0%,100%{rotate:0deg}16%{rotate:-3deg}32%{rotate:3deg}48%{rotate:-3deg}64%{rotate:3deg}80%{rotate:-2deg}}
+@keyframes hincha{0%,40%{opacity:1;scale:1 1}55%{scale:.98 1.05}66%{scale:1.01 .98}82%{scale:.97 1.07}91%{opacity:1}100%{opacity:0;scale:.97 1.07}}
+@keyframes pumBase{0%{opacity:0;scale:1 1}23%{opacity:1;scale:1 .94}59%{scale:1 1.03}100%{opacity:1;scale:1 1}}
+@keyframes abreTapa{0%{opacity:0;transform:rotate(-16.2deg) scaleY(.35) rotate(16.2deg)}17%{opacity:1}42%{transform:rotate(-16.2deg) scaleY(1.12) rotate(16.2deg)}69%{transform:rotate(-16.2deg) scaleY(.96) rotate(16.2deg)}100%{opacity:1;transform:rotate(-16.2deg) scaleY(1) rotate(16.2deg)}}
+@keyframes vuelaRopa{0%{opacity:0;translate:var(--dx) var(--dy);scale:.2;rotate:var(--g)}7%{opacity:1}59%{translate:0 -5%;scale:1.1}75%{scale:.96}100%{opacity:1;translate:0 0;scale:1;rotate:0deg}}
+@keyframes tiembla2{25%{translate:-2px 0}75%{translate:2px 0}}
+@keyframes salta{from{rotate:12deg;translate:0 8%}}
+@keyframes gira{from{rotate:-1080deg}}
+@keyframes tiembla{50%{rotate:-6deg}}
+@keyframes cae{from{translate:0 -40%;opacity:0}}
+@keyframes saluda{0%,100%{rotate:0deg}25%,75%{rotate:-14deg}50%{rotate:10deg}}
+@keyframes late{0%{opacity:0;scale:.8}60%{opacity:1;scale:1.08}100%{scale:1}}
+@keyframes pop{from{scale:0}}
+@keyframes vuela{from{translate:-40% 30%;opacity:0}}
+@keyframes sale{from{translate:0 20%;scale:.4;opacity:0}}
+@keyframes sube{from{translate:0 12px;opacity:0}}
+
+/* ── Pensada para el grupo (Ctrl: tarjetas que se apilan) ── */
+.grupo{background:var(--brand-dark);color:var(--white);padding:96px 0}
+.grupo h2{color:var(--white)}
+.grupo .lead{color:var(--brand-lighter)}
+.mazo{display:grid;gap:16px;margin-top:48px}
+.carta{background:var(--white);color:var(--text);border-radius:28px;padding:32px 24px;display:grid;grid-template-columns:minmax(0,1fr) 88px;gap:16px;align-items:start;box-shadow:0 16px 32px -20px rgba(28,12,8,.6);min-height:200px}
+.carta h3{font-size:clamp(1.375rem,5vw,1.75rem);font-weight:800;letter-spacing:-.02em;line-height:1.15}
+.carta p{color:var(--text-2);margin-top:8px}
+.carta .ilu{position:relative;width:88px}
+.grupo.fijo{padding-bottom:0}
+.grupo.fijo .pista{height:calc(var(--n) * 60vh + 100vh)}
+.grupo.fijo .escena{position:sticky;top:64px;height:calc(100vh - 64px);display:grid;grid-template-columns:minmax(0,1fr);align-content:center;gap:40px}
+@media (min-width:900px){.grupo.fijo .escena{grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:center}}
+.grupo.fijo .mazo{position:relative;height:300px;margin:0;display:block}
+.grupo.fijo .carta{position:absolute;inset:0 0 auto;will-change:transform;transform-origin:50% 0}
+
+/* ── Tipos de viaje (Ctrl: lista en rueda) ── */
+.tipos{padding:96px 0}
+.rueda{list-style:none;padding:0;margin-top:40px;display:grid;gap:16px}
+.rueda li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;align-items:center;font-size:1.375rem;font-weight:800;letter-spacing:-.02em}
+.rueda li>img{width:96px;height:72px;object-fit:cover;border-radius:16px}
+/* Móvil: cinta de fotos que pasa sola (se desplaza el scroll, no una animación), así se puede deslizar con el dedo; al soltar, sigue sola a los 2,5 s. Con «reducir movimiento», solo a mano */
+@media (max-width:899px){
+  .tipos{overflow:hidden}
+  .tipos .rueda{display:flex;gap:12px;margin:32px calc(-1 * var(--m)) 0;padding-inline:var(--m);overflow-x:auto;scrollbar-width:none;overscroll-behavior-x:contain}
+  .tipos .rueda::-webkit-scrollbar{display:none}
+  .tipos .rueda li{position:relative;display:block;flex:none;width:min(62vw,260px);aspect-ratio:3/4;border-radius:24px;overflow:hidden;font-size:1.25rem;color:var(--white)}
+  .tipos .rueda li>img{position:absolute;inset:0;width:100%;height:100%;border-radius:0}
+  .tipos .rueda li::after{content:"";position:absolute;inset:50% 0 0;background:linear-gradient(transparent,rgba(28,12,8,.7))}
+  .tipos .rueda .tt{position:absolute;z-index:1;left:16px;right:16px;bottom:16px;line-height:1.15;gap:8px}
+  .tipos .rueda .tt .ico{width:36px;height:36px}
+  .tipos .rueda:not(.corre){scroll-snap-type:x mandatory}
+  .tipos .rueda:not(.corre) li{scroll-snap-align:start}
 }
 
-/* ── Planes: carrusel de Tarjeta/Plan (portada de ilustración, variante real del DS) ── */
-.planes{padding-block:96px 72px;background:var(--brand-50);overflow:hidden}
-.planes .lead{font-size:1.125rem;color:var(--text-2);margin-top:16px;max-width:30rem}
-.carrusel{list-style:none;display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:36px calc(50% - 125px);margin:0;scrollbar-width:none}
-.carrusel::-webkit-scrollbar{display:none}
-.pcard{flex:none;width:250px;scroll-snap-align:center;background:var(--white);border-radius:24px;overflow:hidden;box-shadow:0 18px 40px -16px rgba(57,30,22,.25);transform:scale(var(--z,1));opacity:var(--o,1);transition:transform .15s linear,opacity .15s linear}
-@media (hover:hover) and (pointer:fine){.pcard:hover{--z:1.04!important;--o:1!important}}
-.pcover{height:150px;position:relative;display:grid;place-items:center;background:linear-gradient(160deg,var(--brand-lighter),var(--brand-300))}
-.pcover img{width:104px;height:104px}
-/* Con destino decidido, la portada es la foto (como en la app, que la sugiere desde Unsplash); sin destino, la ilustración */
-.pcover.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.ptag{position:absolute;top:12px;left:12px;font-size:.6875rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;border-radius:999px;padding:4px 10px;background:var(--white);color:var(--brand-dark)}
-.ptag.vot{background:var(--action-100);color:var(--action-700)}
-.pbody{padding:14px 16px 18px;display:grid;gap:4px}
-.pbody b{font-size:1.0625rem}.pbody>span{font-size:.875rem;color:var(--text-2)}
-.pav{display:flex;align-items:center;margin-top:8px}
-.pav i,.pav em{width:28px;height:28px;border-radius:50%;border:2px solid var(--white);margin-left:-8px;display:grid;place-items:center;font:normal 700 .6875rem var(--f);background:var(--brand-dark);color:var(--white)}
-.pav i:first-child{margin-left:0}.pav i:nth-child(2){background:var(--brand)}.pav i:nth-child(3){background:var(--action)}
-.pav em{background:var(--brand-lighter);color:var(--brand-dark);width:34px;border-radius:14px}
-.nota{text-align:center;color:var(--text-2)}
-@media (prefers-reduced-motion:reduce){.pcard{transform:none!important;opacity:1!important}}
+/* «Sigue bajando» en las escenas fijas: hay gente que no sabía que tenía que bajar (primera landing). Al tocarlo pasa a lo siguiente; desaparece al final de la escena */
+.sigue{position:absolute;z-index:6;left:50%;bottom:24px;translate:-50% 0;display:inline-flex;flex-direction:column;align-items:center;gap:2px;min-height:44px;min-width:44px;padding:4px 12px;border:0;background:none;font:800 .6875rem/1 var(--f);letter-spacing:.12em;text-transform:uppercase;color:var(--text-2);cursor:pointer;transition:opacity .3s}
+.sigue svg{width:20px;height:20px}
+.sigue.clara{color:var(--brand-lighter)}
+/* En funcionalidades y tipos va en la columna del texto, debajo de la lista, a la vista y junto a lo que pasa */
+.sigue.en-columna{position:static;translate:none;flex-direction:row;gap:6px;padding:12px 0;margin-top:8px;align-self:flex-start}
+/* En «Pensada para el grupo» va debajo del montón, en su sitio (no flotando), para que nunca pise una tarjeta */
+@media (max-width:899px){.grupo .sigue{position:static;translate:none;justify-self:center;grid-column:1/-1;margin-top:-8px}}
+/* Escritorio: abajo del todo, centrado, como en las demás escenas fijas */
+@media (max-width:899px){.sigue{bottom:calc(88px + env(safe-area-inset-bottom,0px))}} /* encima de la píldora de descarga */
+.sigue.fuera{opacity:0;pointer-events:none}
+@media (prefers-reduced-motion:no-preference){.sigue svg{animation:bota 1.6s ease-in-out infinite}}
+@keyframes bota{50%{translate:0 4px}}
+.grupo:not(.fijo) .sigue,.rasgos:not(.fijo) .sigue,.tipos:not(.fijo) .sigue{display:none}
+.rasgos.fijo .escena,.tipos.fijo .escena,.grupo.fijo .escena{position:sticky}
 
-/* ── Roles (oscuro) ───────────────────────────────────────── */
-.roles-sec{padding-block:96px;background:var(--brand-darker);color:var(--white)}
-.roles-sec .sec-h2 .cita{color:var(--brand-lighter)}
-.roles{display:grid;gap:16px;margin-top:40px}
-.rol{border:1px solid rgba(248,236,232,.22);border-radius:28px;padding:28px}
-.rol .eti{color:var(--brand-300)}
-.rol h3{font-size:clamp(1.5rem,6vw,2rem);font-weight:800;line-height:1.1;letter-spacing:-.02em;margin:8px 0 14px}
-.rol ul{list-style:none;padding:0;display:grid;gap:10px;color:var(--brand-lighter)}
-.rol li{display:flex;gap:10px}.rol li::before{content:"→";color:var(--brand-300)}
-.cta-centro{display:flex;justify-content:center;margin-top:40px}
-.cta-centro .btn{width:100%;max-width:360px}
-.roles-sec .btn{background:var(--white);color:var(--brand-darker)}
+.tipos.fijo{padding-bottom:0}
+.tipos.fijo .pista{height:calc(var(--n) * 45vh + 100vh)}
+.tipos.fijo .escena{position:sticky;top:64px;height:calc(100vh - 64px);display:grid;align-content:center;gap:32px}
+@media (min-width:900px){.tipos.fijo .escena{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}}
+.tipos.fijo .rueda{position:relative;height:300px;margin:32px 0 0;display:block;perspective:900px;overflow:hidden;mask-image:linear-gradient(transparent,#000 30%,#000 70%,transparent)}
+.tipos.fijo .rueda li{position:absolute;left:0;right:0;top:50%;height:60px;margin-top:-30px;display:flex;font-size:clamp(1.5rem,2.6vw,2.25rem);will-change:transform,opacity;transform-origin:50% 50% -120px}
+.tipos.fijo .rueda li>img{display:none}
+/* Tipo picker: filas juntas, banda de selección en el centro y el icono 3D del tipo de plan de la app */
+.tt{display:inline-flex;align-items:center;gap:12px}
+.tt .ico{width:40px;height:40px;flex:none}
+.tipos.fijo .rueda::before{content:"";position:absolute;left:0;right:0;top:50%;height:68px;margin-top:-34px;border-radius:20px;background:var(--white);border:1px solid var(--line)}
+.tipos.fijo .rueda li{padding-left:16px}
+.tipos.fijo .rueda .ico{width:44px;height:44px}
+.fotos{display:none}
+.tipos.fijo .fotos{display:block;position:relative;height:min(52vh,440px);border-radius:28px;overflow:hidden;background:var(--brand-darker)}
+.tipos.fijo .fotos img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .5s,transform 1.2s var(--ease)}
+.tipos.fijo .fotos img.on{opacity:1;transform:none}
 
-/* ── Prueba social: más aire. Cifras en una fila con filete, una cita protagonista grande sin caja y dos secundarias ── */
-.social{padding-block:112px;background:var(--white);overflow:hidden}
-.nums{display:grid;grid-template-columns:1fr;gap:32px;margin-top:56px}
-.num{border-top:1px solid var(--line);padding-top:20px}
-.num strong{display:block;font-size:clamp(3.5rem,15vw,6rem);font-weight:800;line-height:.9;letter-spacing:-.04em;color:var(--brand-dark)}
-.num span{display:block;margin-top:10px;color:var(--text-2);font-size:1.0625rem;max-width:26ch}
-/* Cita protagonista: comillas tipográficas gigantes (Open Sans 800) que flotan como los elementos del hero */
-.cita-grande{position:relative;margin:88px 0 0;padding:clamp(40px,10vw,72px) 0 clamp(48px,12vw,88px)}
-.cita-grande p{position:relative;z-index:1;font-style:italic;font-size:clamp(1.6rem,6.6vw,2.9rem);line-height:1.18;letter-spacing:-.01em;color:var(--text);max-width:22ch}
-/* Comillas clásicas redondeadas (forma de «66» y «99»), dibujadas en SVG para no depender de la fuente */
-.comilla{position:absolute;width:clamp(72px,20vw,128px);height:auto;fill:var(--brand-300);pointer-events:none}
-.c-abre{top:0;left:0}
-.c-cierra{bottom:0;left:min(70vw,38rem);fill:var(--brand-lighter)}
-.f-quien{position:absolute;right:0;top:-8px;display:flex;gap:10px;align-items:center}
-.f-quien .mini-av{display:flex}
-.f-quien .mini-av i{width:28px;height:28px;border-radius:50%;border:2px solid var(--white);margin-left:-8px;background:var(--brand-dark);color:var(--white);font:normal 700 .6875rem/24px var(--f);text-align:center}
-.f-quien .mini-av i:first-child{margin-left:0}.f-quien .mini-av i:nth-child(2){background:var(--brand)}.f-quien .mini-av i:nth-child(3){background:var(--action)}
-@media (max-width:899px){.f-quien{position:static;display:inline-flex;margin-top:28px}}
-@media (prefers-reduced-motion:no-preference){
-  .comilla{animation:flota 6s ease-in-out infinite alternate}
-  .c-cierra{animation-delay:-3s}
-  .f-quien{animation:flota 7s ease-in-out infinite alternate}
-}
-/* Citas secundarias como burbujas de chat, el mismo lenguaje que el chat del problema */
-.citas-peq{display:grid;gap:16px;margin-top:56px}
-.burbuja{margin:0;background:var(--brand-lighter);border-radius:22px 22px 22px 6px;padding:18px 22px;max-width:34rem}
-.burbuja.b-der{justify-self:end;border-radius:22px 22px 6px 22px;background:var(--sand)}
-.burbuja p{font-style:italic;font-size:1.125rem;line-height:1.4;color:var(--text)}
-.social .fuente{margin-top:40px}
-@media (min-width:900px){
-  .social{padding-block:144px}
-  .nums{grid-template-columns:1fr 1fr;gap:64px}
-  .citas-peq{grid-template-columns:1fr 1fr;gap:24px;align-items:end}
-}
-
-/* ── Preguntas frecuentes ────────────────────────────────── */
-.faq{padding-block:96px;background:var(--sand)}
-.faq-lista{margin-top:32px;border-top:1px solid var(--line)}
-/* Escritorio: título a la izquierda (fijo mientras se leen las respuestas) y preguntas a la derecha */
-@media (min-width:900px){.faq-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px;align-items:start}.faq-grid>div:first-child{position:sticky;top:96px}.faq-grid .faq-lista{margin-top:0}}
+/* ── FAQ, marcas, cierre y pie ── */
+.faq{padding:96px 0;border-top:1px solid var(--line)}
+@media (min-width:900px){.faq-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px;align-items:start}}
 .faq details{border-bottom:1px solid var(--line)}
-.faq summary{min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px;font-size:1.125rem;font-weight:700;cursor:pointer;list-style:none}
+.faq summary{list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:64px;padding:16px 0;font-weight:700;font-size:1.125rem;cursor:pointer}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"";flex:none;width:28px;height:28px;border-radius:50%;background:var(--white) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%239a513b' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='M12 6v12M6 12h12'/%3E%3C/svg%3E") center/16px no-repeat;transition:transform .25s var(--ease)}
-.faq details[open] summary::after{transform:rotate(45deg)}
-.faq details p{padding-bottom:20px;color:var(--text-2);max-width:40rem}
+.faq summary::after{content:"";width:12px;height:12px;flex:none;border-right:2px solid var(--brand-dark);border-bottom:2px solid var(--brand-dark);rotate:45deg;translate:0 -3px;transition:rotate .25s var(--ease)}
+.faq details[open] summary::after{rotate:225deg;translate:0 3px}
+.faq details p{padding-bottom:24px;color:var(--text-2);max-width:38rem}
+.faq-lista{margin-top:32px;border-top:1px solid var(--line)}
+@media (min-width:900px){.faq-lista{margin-top:0}}
+.marcas{padding:64px 0 96px}
+.marcas .caja{border-top:1px solid var(--line);padding-top:48px;display:grid;gap:16px}
+@media (min-width:900px){.marcas .caja{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px}}
+.marcas h2{font-size:clamp(1.75rem,5.6vw,2.5rem)}
+.correo{font-weight:700;font-size:1.125rem}
+/* El cierre sube como una hoja: esquinas de arriba redondeadas (radio de las hojas inferiores de la app) sobre el fondo arena */
+.cierre{position:relative;background:var(--brand-dark);color:var(--white);padding:96px 0 0;overflow:hidden;text-align:center;border-radius:32px 32px 0 0}
+.cierre h2{color:var(--white)}
+.cierre .lead{color:var(--brand-lighter);margin-inline:auto}
+.cierre .tiendas{justify-content:center;margin-top:32px}
+.pronto{margin-top:8px}.cierre .pronto{color:var(--brand-lighter)}
+.marca-gigante{display:block;width:calc(100% - 2*var(--m));max-width:1168px;margin:64px auto 0;color:var(--brand);translate:0 30%;will-change:transform}
+.marca-gigante svg{width:100%;height:auto;aspect-ratio:141.8/24;display:block}
+.pie{background:var(--brand-darker);color:var(--brand-lighter);padding:40px 0 calc(40px + env(safe-area-inset-bottom,0px));font-size:.875rem}
+.pie .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between}
+.pie nav{display:flex;flex-wrap:wrap;gap:0 24px}
+.pie a{color:var(--white);display:inline-flex;align-items:center;min-height:44px}
 
-/* ── Marcas ─────────────────────────────────────────────── */
-.marcas{padding-block:96px;background:var(--white)}
-.marcas p:not(.eti){margin-top:16px;font-size:1.125rem;color:var(--text-2);max-width:36rem}
-.encaje{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
-.encaje li{font-size:.875rem;font-weight:600;padding:8px 14px;border-radius:999px;background:var(--brand-50);color:var(--brand-dark)}
-.marcas-grid{display:grid;gap:48px;align-items:center}
-/* Collage de portadas: tres fotos de plan superpuestas y giradas, con la sombra de las tarjetas de la app */
-.collage{position:relative;height:340px;max-width:440px;width:100%;margin-inline:auto}
-.collage img{position:absolute;width:58%;aspect-ratio:4/5;object-fit:cover;border-radius:24px;box-shadow:var(--sombra);border:6px solid var(--white)}
-.collage .c1{left:0;top:24px;transform:rotate(-6deg)}
-.collage .c2{left:21%;top:0;transform:rotate(3deg);z-index:2}
-.collage .c3{right:0;top:40px;transform:rotate(8deg)}
-@media (min-width:900px){.marcas-grid{grid-template-columns:1.1fr .9fr;gap:64px}.collage{height:420px}}
-.btn-borde{background:transparent;color:var(--brand-dark);box-shadow:inset 0 0 0 2px var(--brand-dark)}
-.btn-borde:hover{background:var(--brand-lighter);color:var(--brand-dark)}
+/* Píldora fija de descarga en móvil (Ctrl) */
+.pildora{position:fixed;z-index:60;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));translate:-50% 140%;transition:translate .5s var(--ease);box-shadow:0 12px 28px -12px rgba(28,12,8,.6)}
+.pildora.ver{translate:-50% 0}
+@media (min-width:900px){.pildora{display:none}}
 
-/* ── Formulario final ───────────────────────────────────── */
-.final{padding-block:96px;background:var(--brand-dark);color:var(--white)}
-.final .sec-h2 .cita{color:var(--brand-lighter)}
-.final .sub-final{margin-top:16px;font-size:1.125rem;color:var(--brand-lighter);max-width:30rem}
-.garantias{list-style:none;padding:0;display:grid;gap:10px;margin-top:28px;color:var(--brand-lighter)}
-.garantias li{display:flex;gap:10px;align-items:center}
-.garantias li::before{content:"✓";flex:none;width:24px;height:24px;border-radius:50%;background:rgba(255,255,255,.16);color:var(--white);display:grid;place-items:center;font-size:.8125rem;font-weight:800}
-.final-grid{display:grid;gap:8px}
-/* Escritorio: texto a la izquierda y formulario a la derecha, alineados arriba, para ocupar todo el ancho */
-@media (min-width:900px){.final-grid{grid-template-columns:1fr 1fr;gap:64px;align-items:center}.final-form .form-beta,.final-form .beta-ok{margin-top:0;max-width:none}}
-.form-beta{display:grid;gap:24px;margin-top:36px;background:var(--white);color:var(--text);border-radius:28px;padding:28px;max-width:34rem}
-.campo{display:grid;gap:8px;border:0;padding:0;margin:0;min-width:0}
-.campo label,.campo legend{font-size:1rem;font-weight:700}.campo legend{padding:0;margin-bottom:8px}
-.campo input[type=email]{min-height:52px;border:1px solid var(--text-3);border-radius:12px;padding:0 16px;font:400 1rem var(--f);color:var(--text);background:var(--white)}
-.campo input[aria-invalid=true]{border-color:var(--error)}
-.plataformas{display:flex;gap:8px;flex-wrap:wrap}
-.opcion{display:flex;align-items:center;gap:8px;min-height:52px;padding:0 18px;border:1px solid var(--line);border-radius:999px;font-weight:600!important;cursor:pointer}
-.opcion:has(input:checked){border-color:var(--brand-dark);background:var(--brand-lighter)}
-.opcion input{accent-color:var(--brand-dark);width:20px;height:20px;margin:0}
-.casilla{display:grid;grid-template-columns:20px 1fr;align-items:start;gap:16px}
-.casilla input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--brand-dark)}
-.casilla label{font-weight:400!important;font-size:.875rem;line-height:1.5;color:var(--text-2)}
-.error{color:var(--error);font-size:.875rem;font-weight:600}
-.form-beta .btn{width:100%}
-.form-beta .btn[disabled]{opacity:.7;cursor:progress}
-.trampa{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
-.beta-ok{position:relative;margin-top:36px;background:var(--white);color:var(--text);border-radius:28px;max-width:34rem}
-/* El éxito es un «pase» para la prueba, como una tarjeta de embarque: cabecera, datos y una línea troquelada */
-.beta-ok-cab{padding:32px 28px 24px;padding-right:120px}
-.beta-ok-t{font-size:clamp(2.4rem,10vw,3.25rem);font-weight:800;line-height:1;letter-spacing:-.03em;margin-top:10px}
-.beta-ok .cita{color:var(--text-2)}
-.beta-ok-ilu{position:absolute;top:-28px;right:16px;width:104px;transform:rotate(8deg);pointer-events:none}
-.beta-ok-datos{display:grid;grid-template-columns:1fr 1fr;gap:16px 20px;padding:0 28px 28px;margin:0}
-.beta-ok-datos .ancho{grid-column:1/-1}
-.beta-ok-datos dt{font-size:.6875rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3)}
-.beta-ok-datos dd{margin:4px 0 0;font-weight:700;font-size:1.0625rem;overflow-wrap:anywhere}
-.beta-ok-estado{display:inline-flex;align-items:center;gap:6px;padding:2px 10px 2px 8px;border-radius:999px;background:var(--success-light);color:var(--success-dark);font-size:.875rem}
-.beta-ok-estado::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--success-dark)}
-.beta-ok-pie{position:relative;padding:24px 28px 28px;border-top:2px dashed var(--line);color:var(--text-2)}
-.beta-ok-pie strong{color:var(--text)}
-.beta-ok-pie::before,.beta-ok-pie::after{content:"";position:absolute;top:-13px;width:24px;height:24px;border-radius:50%;background:var(--brand-dark)}
-.beta-ok-pie::before{left:-12px}.beta-ok-pie::after{right:-12px}
-@media (prefers-reduced-motion:no-preference){.beta-ok:not([hidden]){animation:entra .5s var(--ease) both}.beta-ok-ilu{animation:pop .6s .2s var(--ease) both}}
-
-/* ── Pie ─────────────────────────────────────────────────── */
-/* Pie organizado: marca y lema a la izquierda, dos columnas de enlaces, y una línea final con el © */
-.pie{background:var(--brand-darker);color:var(--brand-lighter);padding-block:64px calc(32px + env(safe-area-inset-bottom,0px))}
-.pie .logotipo{color:var(--white);height:26px}
-.pie .cita{color:var(--brand-300)}
-.pie-arriba{display:grid;gap:40px}
-.pie-marca p{margin-top:12px;font-size:1.125rem;color:var(--brand-lighter)}
-.pie-cols{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-.pie-cols div{display:flex;flex-direction:column}
-.pie-t{font-size:.75rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--brand-300);margin-bottom:4px}
-.pie-cols a{color:var(--white);min-height:44px;display:inline-flex;align-items:center;text-decoration:none}
-.pie-cols a:hover{text-decoration:underline}
-.pie-abajo{margin-top:40px;padding-top:20px;border-top:1px solid rgba(248,236,232,.18)}
-.pie small{font-size:.8125rem;color:var(--brand-300)}
-@media (min-width:900px){.pie-arriba{grid-template-columns:1fr auto;align-items:start}.pie-cols{grid-template-columns:repeat(2,minmax(160px,auto));gap:64px}}
-
-@media (min-width:900px){
-  .problema-grid{grid-template-columns:1.1fr .9fr;gap:64px}
-  .roles{grid-template-columns:1fr 1fr}
+/* Entrada: el panel del hero se abre con la forma del móvil (Kiosk); los botones ya están ahí y funcionan */
+@media (prefers-reduced-motion:no-preference){
+  .escenario .movil{animation:sube 1.1s var(--ease) .5s both}
+  @keyframes abre{from{clip-path:inset(4% calc(50% - 110px) 8% calc(50% - 110px) round 46px)}to{clip-path:inset(0 var(--x) 0 var(--x) round var(--r))}}
 }
+@media (prefers-reduced-motion:reduce){.rota span{transition:none}.pildora{transition:none}}
 </style>
 </head>
-<body>
+<body class="sin-js">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="logotipo" viewBox="0 0 141.8 24">
     <g transform="translate(0 14.31)"><g>
@@ -616,476 +540,497 @@ a{color:var(--brand-dark)}
   </symbol>
 </svg>
 
-<header class="barra" id="barra">
-  <div class="wrap"><a href="#" aria-label="Keinext, inicio"><svg class="logotipo" viewBox="0 0 141.8 24" aria-hidden="true"><use href="#logotipo"/></svg></a><a class="btn btn-sm" href="#unirse" tabindex="-1">Probar Keinext</a></div>
+<header class="barra">
+  <div class="wrap">
+    <a class="logo" href="#" aria-label="Keinext, inicio"><svg class="logotipo" viewBox="0 0 141.8 24" aria-hidden="true"><use href="#logotipo"/></svg></a>
+    <a class="btn descarga" href="#descargar" data-ubicacion="cabecera">Descargar</a>
+  </div>
 </header>
 
 <main>
-  <!-- 1 · HERO -->
   <section class="hero" aria-labelledby="t-hero">
-    <div class="wrap">
-      <a class="logo" href="#" aria-label="Keinext, inicio"><svg class="logotipo" viewBox="0 0 141.8 24" aria-hidden="true"><use href="#logotipo"/></svg></a>
-      <div class="hero-grid">
-        <div class="hero-texto">
-          <h1 id="t-hero"><span class="u entra l1">Del</span> <span class="u cita">¿cuándo podéis?</span> <span class="u entra l3">al <span class="fin">plan cerrado.</span></span></h1>
-          <p class="sub entra">La app para decidir y organizar planes en grupo. Sin perseguir a nadie.</p>
-          <div class="cta entra">
-            <a class="btn" href="#unirse">Probar Keinext <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-            <small>Te avisamos en cuanto puedas usarla.</small>
+    <div class="wrap hero-txt">
+      <h1 id="t-hero"><span class="l1">Del <span class="cita">¿cuándo podéis?</span></span><span class="sr" id="rota-sr">al viaje cerrado.</span><span class="rota" id="rota" aria-hidden="true"><span class="in">al</span> <span class="in">viaje</span> <span class="in">cerrado.</span></span></h1>
+      <p class="lead">La app para decidir y organizar viajes en grupo. Sin perseguir a nadie.</p>
+      <div class="tiendas" id="descargar">
+        <a class="apple" href="https://apps.apple.com/es/app/id6834369123" data-tienda="ios" data-ubicacion="hero"><img src="/assets/tiendas/app-store-en.svg" alt="Descárgalo en el App Store" width="144" height="48"></a>
+        <a class="google" href="https://play.google.com/store/apps/details?id=com.keinext.app" data-tienda="android" data-ubicacion="hero"><img src="/assets/tiendas/google-play-es.png" alt="Disponible en Google Play" width="155" height="60"></a>
+      </div>
+      <p class="nota">Para iPhone y Android.</p>
+    </div>
+    <div class="escenario">
+      <button class="pausa" id="pausa" type="button" aria-label="Pausar la animación del titular"><span><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12" rx="1"/><rect x="9.5" y="2" width="3.5" height="12" rx="1"/></svg></span></button>
+      <div class="movil"><div class="pantalla" id="hero-pantalla"><img src="/assets/pantallas/hito.jpg" alt="Pantalla «¡Hay plan!» de Keinext: el grupo ya tiene fechas y destino"></div></div>
+    </div>
+  </section>
+
+
+  <section class="puerta" id="puerta" aria-labelledby="t-puerta">
+    <div class="fijo">
+      <div class="fondo"></div>
+      <div class="movil"><div class="pantalla">
+        <div class="chat" role="img" aria-label="Ejemplo de chat de grupo: 247 mensajes sin leer, la cuarta encuesta y aún nadie sabe quién puede ir.">
+          <div class="sb" aria-hidden="true">9:41</div>
+          <div class="cab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span class="av" aria-hidden="true">🌊</span><span class="nom"><b>Asturias en mayo 🌊</b><small>Dani, Ana, Marta, Leo, Sara, Javi, tú</small></span></div>
+          <div class="hilo">
+            <span class="dia">HOY</span>
+            <span class="sinleer">247 mensajes sin leer</span>
+            <div class="bur"><b class="c1">Dani</b>¿Al final quién puede el 14?<span class="h">10:02</span></div>
+            <div class="bur encuesta"><b class="c2">Leo</b><b>¿Cangas o Llanes? (encuesta 4)</b><div><span>Cangas</span><span>3</span></div><div><span>Llanes</span><span>2</span></div><span class="h">10:15</span></div>
+            <div class="bur"><b class="c3">Ana</b>¿Alguien tiene el PDF de la casa?<span class="h">11:40</span></div>
+            <div class="bur"><b class="c4">Marta</b>Me he enterado ahora 🙃<span class="h">12:03</span></div>
+            <div class="bur yo">¿Votáis porfa? 🙏<span class="h">12:05 ✓✓</span></div>
           </div>
+          <div class="escribe" aria-hidden="true"><span>Mensaje</span><i></i></div>
         </div>
-        <div class="escena" id="escena">
-          <img class="ilu ilu-1" src="assets/confeti.png" alt="">
-          <div class="flota f1" aria-hidden="true"><b>Fechas del cumple</b>6 de 8 han votado<div class="barra-voto"><i></i></div></div>
-          <div class="movil"><div class="pantalla"><img src="assets/capturas/inicio-vota.png" alt="Inicio de Keinext con la votación «¿Qué fechas elegimos?» del Cumple de Marta abierta" width="786" height="1704"></div></div>
-          <div class="flota f2" aria-hidden="true"><span class="mini-av"><i>L</i><i>M</i><i>D</i><i class="mas">+9</i></span><span><b>12 personas</b>en el plan</span></div>
-          <img class="ilu ilu-2" src="assets/avion.png" alt="">
-        </div>
-      </div>
+        <div class="keinext"><span class="barra-ios gris" aria-hidden="true">9:41</span><img class="conbarra" src="/assets/pantallas/inicio.jpg" alt="Inicio de Keinext con la votación de fechas abierta"></div>
+      </div></div>
+      <div class="bur suelta s1" aria-hidden="true"><b class="c2">Leo</b>¿Pero al final vamos?</div>
+      <div class="bur suelta s2" aria-hidden="true"><b class="c5">Sara</b>Yo el puente no puedo 😅</div>
+      <div class="bur suelta s3" aria-hidden="true"><b class="c1">Javi</b>¿Quién se encargaba del coche?</div>
+      <div class="bur suelta s4" aria-hidden="true"><b class="c3">Ana</b>Pásame otra vez el enlace</div>
+      <div class="texto antes"><h2 class="tinta" id="t-problema"><span class="w"><span class="n" id="cuenta">300</span></span> <span class="w">mensajes</span> <span class="w">después,</span> <span class="w">seguís</span> <span class="w">sin</span> <span class="w">fecha.</span></h2><div class="dato"><strong>74 %</strong><p>de quienes respondieron organiza sus planes por WhatsApp u otros chats. Ahí empieza el lío.<br><span class="nota">Encuesta propia, junio de 2026.</span></p></div></div>
+      <div class="texto despues"><h2 id="t-puerta">Lo decidido, en un sitio.</h2><p>La charla sigue en vuestro grupo de WhatsApp. En Keinext queda lo que decidís, a la vista de todo el grupo.</p></div>
     </div>
   </section>
 
-  <!-- 1b · PROBLEMA: el chat de grupo de hoy -->
-  <section class="problema" aria-labelledby="t-problema">
-    <div class="wrap problema-grid">
-      <div>
-        <p class="eti">Así se organiza hoy</p>
-        <h2 id="t-problema">300 mensajes después, <span class="cita">seguís sin fecha.</span></h2>
-        <ul class="dolores">
-          <li>Las encuestas se pierden entre memes y audios.</li>
-          <li>El PDF del alojamiento está en algún sitio. Nadie sabe dónde.</li>
-          <li>Siempre hay alguien que se entera tarde.</li>
-          <li>Y quien organiza se pasa la semana persiguiendo respuestas.</li>
-        </ul>
-        <p class="cifra"><strong>74&nbsp;%</strong><span>organiza sus planes en <span class="cita">el grupo de WhatsApp.</span> Ahí empieza el lío.</span></p>
-        <p class="fuente">Encuesta propia, junio de 2026.</p>
-      </div>
-      <figure class="movil chat-movil" aria-label="Ejemplo ficticio de un chat de grupo organizando una despedida">
-        <div class="pantalla"><div class="chat-pantalla">
-          <div class="chat-cab"><span class="av" aria-hidden="true">👰</span><div><b>Despedida Laura</b><span>16 personas</span></div></div>
-          <div class="chat-hilo">
-            <p class="sinleer">247 mensajes sin leer</p>
-            <p class="msg"><i>Dani</i>¿Al final quién puede el 14?</p>
-            <div class="encuesta"><b>¿Cádiz o Lisboa? (encuesta 4)</b><div class="op"><span>Cádiz</span><span>3</span></div><div class="op"><span>Lisboa</span><span>2</span></div><span class="fuente">5 de 16 han votado</span></div>
-            <p class="msg"><i>Ana</i>¿Alguien tiene el PDF del alojamiento?</p>
-            <p class="msg"><i>Marta</i>Me he enterado ahora 🙃</p>
-            <p class="msg yo">¿Votáis porfa? 🙏🙏</p>
-          </div>
-        </div></div>
-      </figure>
-    </div>
-  </section>
-
-  <!-- 2 · PANTALLA DE COLOR: ocupa justo la pantalla y la palabra cambia con el scroll (Structured).
-       Al depender del scroll y no de un temporizador, no hace falta botón de pausa (WCAG 2.2.2). -->
-  <section class="color" aria-labelledby="t-color">
-    <div class="color-fija">
-      <div class="wrap">
-        <h2 id="t-color">Decidid<span class="rota" aria-hidden="true"><span id="palabra">las fechas.</span></span><span class="sr">las fechas, el destino, el día a día y la maleta.</span></h2>
-        <p>En un sitio, con fecha de cierre y sin 300 mensajes por medio.</p>
-        </div>
-      <div class="puntos" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
-      <p class="sigue" aria-hidden="true">Sigue bajando<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></p>
-    </div>
-  </section>
-
-  <!-- 3 · FASES: la sección mide 4 pantallas; dentro, una pantalla fija con el móvil y el texto.
-       Cada cuarto de scroll cambia a la vez el texto, la pantalla del móvil y el stepper (móvil y escritorio).
-       Con «reducir movimiento», lista estática: cada fase con su pantalla. -->
-  <section class="fases" aria-labelledby="t-fases">
-    <div class="wrap fases-cab"><p class="eti">Así funciona</p><h2 id="t-fases">Del grupo al plan, <span class="cita">en cuatro fases.</span></h2></div>
-    <div class="fases-scroll">
-      <div class="fases-fija">
-        <div class="wrap raiz">
-          <div class="lado-movil">
-            <ol class="fases-nav" aria-label="Fases">
-              <li><button type="button" data-ir="0" aria-current="step" aria-label="Fase 1: Invitar"><span>01</span></button></li>
-              <li><button type="button" data-ir="1" aria-label="Fase 2: Decidir"><span>02</span></button></li>
-              <li><button type="button" data-ir="2" aria-label="Fase 3: Organizar"><span>03</span></button></li>
-              <li><button type="button" data-ir="3" aria-label="Fase 4: Preparar"><span>04</span></button></li>
-            </ol>
-            <div class="movil" aria-hidden="true"><div class="pantalla">
-              <img class="capa on" src="assets/capturas/invitar.png" alt="">
-              <img class="capa" src="assets/capturas/sorteo.png" alt="">
-              <img class="capa" src="assets/capturas/semana.png" alt="">
-              <img class="capa" src="assets/capturas/maleta.png" alt="">
-            </div></div>
-          </div>
-          <div class="pasos">
-            <article class="paso on" data-paso="0"><div class="movil paso-movil"><div class="pantalla"><img src="assets/capturas/invitar.png" alt="" loading="lazy"></div></div><div class="tarj"><p class="eti">01 · Invitar</p><h3>Crea el plan e invita a tu grupo.</h3><p>Ponle nombre y comparte el enlace por WhatsApp. Tu grupo entra con un toque, y quien solo quiere mirar no necesita cuenta.</p></div></article>
-            <article class="paso" data-paso="1"><div class="movil paso-movil"><div class="pantalla"><img src="assets/capturas/sorteo.png" alt="" loading="lazy"></div></div><div class="tarj"><p class="eti">02 · Decidir</p><h3>Abre la votación de fechas y destino.</h3><p>Tu grupo vota con un toque antes de la fecha de cierre. ¿Empate? Rondas de desempate y, si nadie cede, <span class="cita">sorteo</span>&nbsp;🎲.</p></div></article>
-            <article class="paso" data-paso="2"><div class="movil paso-movil"><div class="pantalla"><img src="assets/capturas/semana.png" alt="" loading="lazy"></div></div><div class="tarj"><p class="eti">03 · Organizar</p><h3>Monta el día a día.</h3><p>Actividades, reservas y PDF en su día. Tu grupo también aporta, y tú puedes deshacer cualquier cambio.</p></div></article>
-            <article class="paso" data-paso="3"><div class="movil paso-movil"><div class="pantalla"><img src="assets/capturas/maleta.png" alt="" loading="lazy"></div></div><div class="tarj"><p class="eti">04 · Preparar</p><h3>Prepara tu maleta.</h3><p>Elige un look para cada plan y llévate solo lo que vas a usar. Compártela y mira qué lleva el resto.</p></div></article>
-            <button type="button" class="fases-sig"><span>Siguiente: Decidir</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 4 · MOSAICO -->
-  <section class="mosaico" aria-labelledby="t-mosaico">
+  <section class="rasgos" id="rasgos" aria-labelledby="t-rasgos">
     <div class="wrap">
-      <p class="eti">Por qué Keinext</p>
-      <h2 id="t-mosaico">Hecho para planes de grupo <span class="cita">de verdad.</span></h2>
-      <div class="bento">
-        <article class="tile t-osc t-1 anima">
-          <div><h3>Se decide, <span class="cita">no se debate.</span></h3><p>Cada votación tiene fecha de cierre. Si hay empate, rondas; si nadie cede, sorteo. Y queda decidido a la vista de todo el grupo.</p></div>
-          <div class="recorte r-sorteo"><img src="assets/capturas/sorteo.png" alt="Votación de fechas decidida por sorteo entre las dos opciones empatadas"></div>
-        </article>
-        <article class="tile t-ros t-2 anima">
-          <div><h3>Tú tienes la última palabra.</h3><p>El grupo propone y cambia cosas. Tú lo ves al momento.</p></div>
-          <div class="aviso" aria-hidden="true"><span class="av">P</span><p>Pedro ha cambiado la cena del sábado a las 22:00.</p><b>Deshacer</b></div>
-        </article>
-        <article class="tile t-bla t-3 anima">
-          <div><h3>Nadie se queda fuera.</h3><p>Con el enlace, cualquiera ve el plan sin crear cuenta.</p></div>
-          <div class="enlace" aria-hidden="true"><img src="assets/portada-laura.jpg" alt="" width="84" height="84"><div><b>Despedida de Laura</b>Mallorca · 26 jul – 8 ago<br>keinext.app</div></div>
-        </article>
-        <article class="tile t-are t-4 anima">
-          <img class="ilu3d" src="assets/mochila.png" alt="">
-          <div><h3>Tus planes, <span class="cita">estés donde estés.</span></h3><p>Con wifi o sin cobertura, el plan, las reservas y los PDF siempre están a mano.</p></div>
-          <div style="display:grid;gap:10px;width:100%;max-width:360px" aria-hidden="true">
-            <div class="offline">Sin conexión · Ves el plan tal y como estaba a las 9:40</div>
-            <div class="filas"><div><b>Sáb 26</b>Vuelo PMI · 10:40<span class="pdf">PDF</span></div><div><b>Sáb 26</b>Check-in Villa Sa Rota · 16:00</div></div>
-          </div>
-        </article>
-      </div>
+      <div class="rasgos-cab"><h2 id="t-rasgos">De crear el plan a hacer la maleta.</h2><p class="lead">Lo que hace Keinext para que el viaje salga adelante.</p></div>
+      <div class="pista"><div class="escena">
+        <div class="izq-col"><ol class="indice" id="indice" aria-label="Qué hace Keinext"></ol><div class="textos" id="textos"></div><button type="button" class="sigue solo-fijo en-columna" data-paso=".7"><span>Sigue bajando</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+        <div class="segs" id="segs" aria-hidden="true"></div>
+        <div class="lista" id="lista-rasgos">
+          <article class="rasgo" data-foto="sofa">
+            <div class="txt"><h3>Crea el plan e invita al grupo</h3><p>Ponle nombre y portada y pasa el enlace por WhatsApp. Quien no tenga la app ve el plan sin cuenta.</p></div>
+            <div class="panel"><img class="foto" src="/assets/fotos/sofa-amistades.jpg" alt="" loading="lazy"><div class="movil"><div class="pantalla"><img src="/assets/pantallas/vera.jpg" alt="Plan «Escapada a la Vera»: 10 personas y la votación de fechas abierta" loading="lazy"></div></div>
+              <div class="chip der"><div class="ilu saludo" aria-hidden="true"><img class="onda" src="/assets/capas/saludo-onda-1.png" alt=""><img class="onda" src="/assets/capas/saludo-onda-2.png" alt=""><img class="mano" src="/assets/capas/saludo-mano.png" alt=""></div><span><b>Sin cuenta</b>para ver el plan</span></div></div>
+          </article>
+          <article class="rasgo" data-foto="vera">
+            <div class="txt"><h3>Votad fechas y destino</h3><p>Votaciones con fecha de cierre, desde Inicio y sin entrar en el plan. Te avisamos antes de que se cierren.</p></div>
+            <div class="panel"><img class="foto" src="/assets/fotos/vera.jpg" alt="" loading="lazy"><div class="movil"><div class="pantalla"><span class="barra-ios gris" aria-hidden="true">9:41</span><img class="conbarra" src="/assets/pantallas/votos.jpg" alt="Quién ha votado cada fecha: 7 de 10 han votado" loading="lazy"></div></div>
+              <div class="chip izq"><div><b>7 de 10 han votado</b><div class="barra-voto"><i></i></div></div></div></div>
+          </article>
+          <article class="rasgo" data-foto="mallorca">
+            <div class="txt"><h3>¿Empate? Otra ronda o sorteo</h3><p>Si hay empate, otra ronda solo entre las empatadas. Quien organiza también puede sortearlas, a la vista de todo el grupo.</p></div>
+            <div class="panel"><img class="foto" src="/assets/fotos/portada-mallorca.jpg" alt="" loading="lazy"><div class="movil"><div class="pantalla"><img src="/assets/pantallas/sorteo.jpg" alt="Resultado de un sorteo entre dos fechas empatadas en la ronda 2" loading="lazy"></div></div>
+              <div class="chip der"><div class="ilu ruleta" aria-hidden="true"><img src="/assets/capas/ruleta-base.png" alt=""><img class="disco" src="/assets/capas/ruleta-disco.png" alt=""><img class="flecha" src="/assets/capas/ruleta-flecha.png" alt=""></div><span><b>Sorteo</b>entre las empatadas</span></div></div>
+          </article>
+          <article class="rasgo" data-foto="lisboa">
+            <div class="txt"><h3>¿Vienes?</h3><p>Con las fechas cerradas, cada persona responde «Voy» o «No puedo», y todo el grupo ve quién viene.</p></div>
+            <div class="panel"><img class="foto" src="/assets/fotos/lisboa.jpg" alt="" loading="lazy"><div class="movil"><div class="pantalla"><img src="/assets/pantallas/vienes.jpg" alt="Plan «Puente en Lisboa» con la pregunta «¿Vienes del 4 al 8 de dic.?»" loading="lazy"></div></div>
+              <div class="chip izq"><div class="ilu exito" aria-hidden="true"><img src="/assets/capas/exito2-billete.png" alt=""><img class="avion" src="/assets/capas/exito2-avion.png" alt=""><img class="conf" style="--i:0" src="/assets/capas/exito2-confeti-1.png" alt=""><img class="conf" style="--i:1" src="/assets/capas/exito2-confeti-2.png" alt=""><img class="conf" style="--i:2" src="/assets/capas/exito2-confeti-3.png" alt=""><img class="conf" style="--i:3" src="/assets/capas/exito2-confeti-4.png" alt=""><img class="conf" style="--i:4" src="/assets/capas/exito2-confeti-5.png" alt=""><img class="check" src="/assets/capas/exito2-check.png" alt=""></div><span><b>¡Hay plan!</b>del 4 al 8 de dic.</span></div></div>
+          </article>
+          <article class="rasgo" data-foto="somo">
+            <div class="txt"><h3>Montad el día a día</h3><p>Actividades con hora y lugar, transporte, comidas y visitas. Cualquiera del grupo añade o cambia cosas, y quien organiza tiene la última palabra.</p></div>
+            <div class="panel"><img class="foto" src="/assets/fotos/portada-somo.jpg" alt="" loading="lazy"><div class="movil"><div class="pantalla"><span class="barra-ios" aria-hidden="true">9:41</span><img class="conbarra" src="/assets/pantallas/dia.jpg" alt="Día a día de un viaje a Lisboa, con horas y lugares" loading="lazy"></div></div></div>
+          </article>
+          <article class="rasgo" data-foto="leon">
+            <div class="txt"><h3>Las reservas, a mano</h3><p>Vuelos, trenes, alojamiento y entradas, con su código, sus enlaces y el PDF o la captura del email.</p></div>
+            <div class="panel"><img class="foto" src="/assets/fotos/portada-leon.jpg" alt="" loading="lazy"><div class="movil"><div class="pantalla"><img src="/assets/pantallas/reservas.jpg" alt="Reservas de un viaje a Lisboa: el piso, dos vuelos, un tren y las entradas del Oceanário" loading="lazy"></div></div></div>
+          </article>
+          <article class="rasgo" data-foto="laura">
+            <div class="txt"><h3>Tu maleta, a tu manera</h3><p>Tu propia lista, por días o por tipo. Tráela de otro viaje o compártela con quien quieras del grupo.</p></div>
+            <div class="panel"><img class="foto" src="/assets/fotos/portada-laura.jpg" alt="" loading="lazy"><div class="movil"><div class="pantalla"><span class="barra-ios" aria-hidden="true">9:41</span><img class="conbarra" src="/assets/pantallas/maleta.jpg" alt="Maleta ordenada por días, con cosas marcadas" loading="lazy"></div></div></div>
+          </article>
+          <article class="rasgo" data-foto="coche">
+            <div class="txt"><h3>También sin conexión</h3><p>Lo que ya has abierto se queda en el móvil, para el avión o la casa rural sin cobertura. Y la maleta se marca sin red.</p></div>
+            <div class="panel"><img class="foto" src="/assets/fotos/coche-mapa.jpg" alt="" loading="lazy"><div class="movil"><div class="pantalla"><span class="barra-ios gris" aria-hidden="true">9:41</span><img class="conbarra" src="/assets/pantallas/inicio.jpg" alt="Inicio de Keinext con una votación de fechas y tus próximos planes" loading="lazy"></div></div>
+              <div class="chip der"><div class="ilu mapa" aria-hidden="true"><img src="/assets/capas/mapa-base.png" alt=""><img class="pin" src="/assets/capas/mapa-pin-1.png" alt=""><img class="pin p2" src="/assets/capas/mapa-pin-2.png" alt=""><img class="pin p3" src="/assets/capas/mapa-pin-3.png" alt=""><img class="band" src="/assets/capas/mapa-bandera.png" alt=""></div><span><b>Sin conexión</b>actualizado a las 9:40</span></div></div>
+          </article>
+        </div>
+        <div class="ctrl"><span class="num" id="num-rasgo" aria-hidden="true">1 de 8</span><span class="sr" id="vivo-rasgo" aria-live="polite"></span><div role="group" aria-label="Qué hace Keinext"><button type="button" id="ant" aria-label="Ver la anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" id="sig" aria-label="Ver la siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
+      </div></div>
     </div>
   </section>
 
-  <!-- 5 · PLANES -->
-  <section class="planes" aria-labelledby="t-planes">
-    <div class="wrap"><p class="eti">Viajes en grupo</p><h2 id="t-planes" class="sec-h2">¿Qué plan tenéis <span class="cita">entre manos?</span></h2><p class="lead">Un viaje largo, una despedida, un finde rural o la escapada del cumple. De 2 a 30 personas.</p></div>
-    <ul class="carrusel" aria-label="Ejemplos ficticios de planes en Keinext">
-          <li class="pcard"><div class="pcover foto"><img src="assets/portada-mallorca.jpg" alt=""><span class="ptag ">Organizando</span></div><div class="pbody"><b>Despedida de Laura</b><span>Mallorca · 26 jul – 8 ago</span><span class="pav" aria-label="16 personas"><i>L</i><i>M</i><i>D</i><em>+13</em></span></div></li>
-          <li class="pcard"><div class="pcover"><img src="assets/confeti.png" alt="" width="104" height="104"><span class="ptag vot">Votando</span></div><div class="pbody"><b>Cumple de Marta</b><span>Casa rural · fechas en votación</span><span class="pav" aria-label="12 personas"><i>L</i><i>M</i><i>D</i><em>+9</em></span></div></li>
-          <li class="pcard"><div class="pcover foto"><img src="assets/portada-somo.jpg" alt=""><span class="ptag ">Organizando</span></div><div class="pbody"><b>Escapada a Somo</b><span>Cantabria · 14 – 16 ago</span><span class="pav" aria-label="6 personas"><i>L</i><i>M</i><i>D</i><em>+3</em></span></div></li>
-          <li class="pcard"><div class="pcover"><img src="assets/festival.png" alt="" width="104" height="104"><span class="ptag ">Empezando</span></div><div class="pbody"><b>Festival con la peña</b><span>¿Bilbao o Benicàssim?</span><span class="pav" aria-label="9 personas"><i>L</i><i>M</i><i>D</i><em>+6</em></span></div></li>
-          <li class="pcard"><div class="pcover foto"><img src="assets/portada-leon.jpg" alt=""><span class="ptag ">Empezando</span></div><div class="pbody"><b>Fin de año</b><span>León · 30 dic – 2 ene</span><span class="pav" aria-label="14 personas"><i>L</i><i>M</i><i>D</i><em>+11</em></span></div></li>
-    </ul>
-    <p class="wrap nota">¿Despedida sorpresa? Fácil: no invitas a quien se casa 🤫</p>
+  <section class="grupo" id="grupo" aria-labelledby="t-grupo">
+    <div class="wrap"><div class="pista"><div class="escena">
+      <div><h2 id="t-grupo">Pensada para el grupo.</h2><p class="lead">Puede organizar más de una persona y cada cual ve lo que necesita.</p></div>
+      <div class="mazo">
+        <article class="carta"><div><h3>Nadie se queda fuera</h3><p>Quien no tenga la app ve el plan desde el enlace. Y a quien aún no ha entrado puedes apuntarle en el grupo con su nombre.</p></div><div class="ilu saludo" aria-hidden="true"><img class="onda" src="/assets/capas/saludo-onda-1.png" alt=""><img class="onda" src="/assets/capas/saludo-onda-2.png" alt=""><img class="mano" src="/assets/capas/saludo-mano.png" alt=""></div></article>
+        <article class="carta"><div><h3>Vuestros datos, en la UE</h3><p>Nunca vendemos vuestros datos. Solo medimos cómo se usa la app si nos dejas, y sin tu nombre ni lo que escribes.</p></div><div class="ilu mapa" aria-hidden="true"><img src="/assets/capas/mapa-base.png" alt=""><img class="pin" src="/assets/capas/mapa-pin-1.png" alt=""><img class="pin p2" src="/assets/capas/mapa-pin-2.png" alt=""><img class="pin p3" src="/assets/capas/mapa-pin-3.png" alt=""><img class="band" src="/assets/capas/mapa-bandera.png" alt=""></div></article>
+        <article class="carta"><div><h3>Avisos en el momento justo</h3><p>Te avisamos cuando se abre o está a punto de cerrarse una votación, cuando cambia algo importante y cada mañana del viaje.</p></div><div class="ilu campana" aria-hidden="true"><div class="grupo-c"><img src="/assets/capas/campana-cuerpo.png" alt=""><img class="badajo" src="/assets/capas/campana-badajo.png" alt=""></div></div></article>
+        <article class="carta"><div><h3>Si algo no está bien, nos lo cuentas</h3><p>Desde el plan, con «Informar de un problema». Lo revisamos.</p></div><div class="ilu reventar" aria-hidden="true"><img class="base" src="/assets/capas/error1-base.png" alt=""><img class="tapa" src="/assets/capas/error1-tapa.png" alt=""><img class="cerrada" src="/assets/capas/error1-cerrada.png" alt=""><img class="ropa r1" src="/assets/capas/error1-ropa-1.png" alt=""><img class="ropa r2" src="/assets/capas/error1-ropa-2.png" alt=""><img class="ropa r3" src="/assets/capas/error1-ropa-3.png" alt=""></div></article>
+      </div>
+      <button type="button" class="sigue clara" data-paso=".6"><span>Sigue bajando</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+    </div></div></div>
   </section>
 
-  <!-- 6 · ROLES -->
-  <section class="roles-sec" aria-labelledby="t-roles">
-    <div class="wrap">
-      <h2 id="t-roles" class="sec-h2">Para quien lo organiza todo. <span class="cita">Y para quien solo se apunta.</span></h2>
-      <div class="roles">
-        <article class="rol"><p class="eti">Si organizas</p><h3>Deja de perseguir respuestas.</h3><ul><li>Abres la votación y pones fecha de cierre.</li><li>Keinext avisa al grupo por ti.</li><li>Ves cada cambio y lo deshaces si hace falta.</li></ul></article>
-        <article class="rol"><p class="eti">Si te apuntas</p><h3>Todo el plan, en un sitio.</h3><ul><li>Votas desde Inicio con un toque.</li><li>Horarios, reservas y PDF, a mano y sin cobertura.</li><li>¿Solo quieres mirar? Con el enlace, sin cuenta.</li></ul></article>
-      </div>
-      <p class="cta-centro"><a class="btn" href="#unirse">Probar Keinext</a></p>
-    </div>
+  <section class="tipos" id="tipos" aria-labelledby="t-tipos">
+    <div class="wrap"><div class="pista"><div class="escena">
+      <div><h2 id="t-tipos">¿Qué viaje tenéis entre manos?</h2><p class="lead">Seáis dos o treinta.</p>
+        <ul class="rueda" id="rueda">
+          <li><img src="/assets/fotos/portada-mallorca.jpg" alt="" loading="lazy"><span class="tt"><img class="ico" src="/assets/iconos/avion.png" alt="" width="40" height="40">El viaje de verano</span></li>
+          <li><img src="/assets/fotos/amistades-barcelona.jpg" alt="" loading="lazy"><span class="tt"><img class="ico" src="/assets/iconos/confeti.png" alt="" width="40" height="40">La despedida</span></li>
+          <li><img src="/assets/fotos/vera.jpg" alt="" loading="lazy"><span class="tt"><img class="ico" src="/assets/iconos/casa.png" alt="" width="40" height="40">La escapada rural</span></li>
+          <li><img src="/assets/fotos/lisboa.jpg" alt="" loading="lazy"><span class="tt"><img class="ico" src="/assets/iconos/mapa.png" alt="" width="40" height="40">El puente</span></li>
+          <li><img src="/assets/fotos/portada-somo.jpg" alt="" loading="lazy"><span class="tt"><img class="ico" src="/assets/iconos/playa.png" alt="" width="40" height="40">El finde de playa</span></li>
+          <li><img src="/assets/fotos/portada-leon.jpg" alt="" loading="lazy"><span class="tt"><img class="ico" src="/assets/iconos/coche.png" alt="" width="40" height="40">La ruta en coche</span></li>
+        </ul><button type="button" class="sigue solo-fijo en-columna" data-paso=".45"><span>Sigue bajando</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+      <div class="fotos" id="fotos-tipos" aria-hidden="true"></div>
+    </div></div></div>
   </section>
 
-  <!-- 7 · PRUEBA SOCIAL: tres pisos con aire (título, cifras, una cita protagonista y dos secundarias) -->
-  <section class="social" aria-labelledby="t-social">
-    <div class="wrap">
-      <p class="eti">Lo que nos contaron</p>
-      <h2 id="t-social" class="sec-h2">Lo estamos construyendo <span class="cita">con vosotros.</span></h2>
-      <div class="nums">
-        <div class="num"><strong>86&nbsp;%</strong><span>quiere una app así</span></div>
-        <div class="num"><strong>1 de 3</strong><span>habla, sin preguntarle, del lío de poner de acuerdo al grupo</span></div>
-      </div>
-      <figure class="cita-grande">
-        <svg class="comilla c-abre" viewBox="0 0 72 52" aria-hidden="true"><path d="M6 36a14 14 0 1 0 14-14c-1.6 0-3.1.3-4.5.8C17.4 14.6 23 8.8 31 5.6L29 0C14.6 4.4 6 17.4 6 34v2z"/><path transform="translate(36 0)" d="M6 36a14 14 0 1 0 14-14c-1.6 0-3.1.3-4.5.8C17.4 14.6 23 8.8 31 5.6L29 0C14.6 4.4 6 17.4 6 34v2z"/></svg>
-        <blockquote><p>Resulta difícil poner a todo el mundo de acuerdo y tiene que haber alguien que tire del grupo.</p></blockquote>
-        <svg class="comilla c-cierra" viewBox="0 0 72 52" aria-hidden="true"><g transform="rotate(180 36 26)"><path d="M6 36a14 14 0 1 0 14-14c-1.6 0-3.1.3-4.5.8C17.4 14.6 23 8.8 31 5.6L29 0C14.6 4.4 6 17.4 6 34v2z"/><path transform="translate(36 0)" d="M6 36a14 14 0 1 0 14-14c-1.6 0-3.1.3-4.5.8C17.4 14.6 23 8.8 31 5.6L29 0C14.6 4.4 6 17.4 6 34v2z"/></g></svg>
-        <span class="flota f-quien" aria-hidden="true"><span class="mini-av"><i>A</i><i>J</i><i>P</i></span><span><b>Respuestas reales</b>de nuestra encuesta</span></span>
-      </figure>
-      <div class="citas-peq">
-        <blockquote class="burbuja"><p>“El WhatsApp se queda muy corto.”</p></blockquote>
-        <blockquote class="burbuja b-der"><p>“Planes en los que implica movilizar a mucha gente y acaba siendo un caos organizarlo.”</p></blockquote>
-      </div>
-      <p class="fuente">Encuesta propia, junio de 2026. Citas anónimas.</p>
-    </div>
-  </section>
-
-  <!-- 8 · PREGUNTAS FRECUENTES -->
   <section class="faq" aria-labelledby="t-faq">
     <div class="wrap faq-grid">
-      <div><p class="eti">Preguntas frecuentes</p><h2 id="t-faq" class="sec-h2">Lo que queréis saber <span class="cita">antes de apuntaros.</span></h2></div>
+      <h2 id="t-faq">Lo que queréis saber.</h2>
       <div class="faq-lista">
         <details><summary>¿Cuánto cuesta?</summary><p>Ahora mismo, nada: no tiene coste.</p></details>
-        <details><summary>¿Todo el grupo se tiene que bajar la app?</summary><p>No. Con el enlace pueden ver el plan sin cuenta. Para votar o proponer, sí necesitan la app.</p></details>
+        <details><summary>¿Todo el grupo se tiene que bajar la app?</summary><p>No. Con el enlace, cualquiera ve el plan sin cuenta. Para votar y proponer, hace falta la app y una cuenta.</p></details>
         <details><summary>¿Tiene chat?</summary><p>No, a propósito. La charla sigue en vuestro grupo; Keinext es donde queda lo decidido.</p></details>
-        <details><summary>¿Y los gastos del viaje?</summary><p>Ya puedes apuntar el precio de cada reserva y actividad, y si se paga a partes iguales o cada persona paga lo suyo. Repartir las cuentas y ver quién debe a quién llegará más adelante.</p></details>
-        <details><summary>¿Para iPhone o Android?</summary><p>Para los dos, desde el primer día.</p></details>
-        <details><summary>¿Qué hacéis con mis datos?</summary><p>Lo mínimo para que funcione, en servidores de la UE. No vendemos datos ni ponemos anuncios. <a href="/privacidad/">Política de privacidad</a>.</p></details>
+        <details><summary>¿Y los gastos del viaje?</summary><p>Ya puedes apuntar cuánto cuesta cada reserva y actividad y, en las reservas, si se paga a partes iguales o cada persona la suya. Repartir las cuentas y ver quién debe a quién llegará más adelante.</p></details>
+        <details><summary>¿Para iPhone o Android?</summary><p>Para los dos: está en el App Store y en Google Play.</p></details>
+        <details><summary>¿Qué hacéis con mis datos?</summary><p>Guardamos lo mínimo para que funcione, en servidores de la UE. No vendemos datos y solo medimos cómo se usa la app si nos dejas. Todo, en la <a href="/privacidad/">política de privacidad</a>.</p></details>
       </div>
     </div>
   </section>
 
-  <!-- 9 · MARCAS E INVERSORES -->
   <section class="marcas" aria-labelledby="t-marcas">
-    <div class="wrap marcas-grid">
-      <div>
-      <p class="eti">Marcas e inversores</p>
-      <h2 id="t-marcas" class="sec-h2">¿Hacemos planes <span class="cita">juntos?</span></h2>
-      <p>Keinext quiere ser el sitio donde cada grupo decide sus viajes, despedidas y escapadas, tenga la edad que tenga. Si tienes una marca, un alojamiento o un plan que encaje, o quieres saber más del proyecto, escríbenos.</p>
-      <ul class="encaje" aria-label="Con quién encaja">
-        <li>Alojamientos</li><li>Experiencias y planes</li><li>Destinos</li><li>Inversión</li>
-      </ul>
-      <p style="margin-top:28px"><a class="btn btn-borde" href="mailto:hola@keinext.com">hola@keinext.com</a></p>
-      </div>
-      <!-- Collage de portadas de planes (las mismas fotos de los diseños de Figma): el «sitio» donde una marca puede aparecer -->
-      <div class="collage" aria-hidden="true">
-        <img class="c1" src="assets/portada-mallorca.jpg" alt="">
-        <img class="c2" src="assets/portada-somo.jpg" alt="">
-        <img class="c3" src="assets/portada-leon.jpg" alt="">
-      </div>
-    </div>
+    <div class="wrap"><div class="caja">
+      <h2 id="t-marcas">¿Hablamos?</h2>
+      <div><p class="lead" style="margin-top:0">Si tienes una marca o un alojamiento que encaje con Keinext, o quieres saber más del proyecto, escríbenos.</p><p style="margin-top:16px"><a class="correo" href="mailto:hola@keinext.com">hola@keinext.com</a></p></div>
+    </div></div>
   </section>
 
-  <!-- 10 · FORMULARIO (datos mínimos, RGPD): guarda en Supabase con join_waitlist -->
-  <section class="final" id="unirse" aria-labelledby="t-final">
-    <div class="wrap final-grid">
-      <div>
-      <h2 id="t-final" class="sec-h2">¿Te apuntas al <span class="cita">próximo plan?</span></h2>
-      <p class="sub-final">Apúntate, pruébala antes que nadie y ayúdanos a dejar el <span class="cita">¿cuándo podéis?</span> en el pasado.</p>
-      <ul class="garantias">
-        <li>Sin tarjeta y sin coste.</li>
-        <li>Solo te escribimos para avisarte.</li>
-        <li>Te das de baja cuando quieras.</li>
-      </ul>
-      </div>
-      <div class="final-form">
-      <form id="form-beta" class="form-beta" novalidate>
-        <div class="campo"><label for="beta-email">Tu email</label><input id="beta-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="nombre@ejemplo.com" required aria-describedby="beta-email-error"><p id="beta-email-error" class="error" hidden>Escribe un email válido, por ejemplo nombre@ejemplo.com.</p></div>
-        <fieldset class="campo"><legend>¿Qué móvil tienes?</legend><div class="plataformas"><label class="opcion"><input type="radio" name="plataforma" id="beta-ios" value="ios" required> iPhone</label><label class="opcion"><input type="radio" name="plataforma" id="beta-android" value="android"> Android</label></div><p id="beta-plataforma-error" class="error" hidden>Elige tu móvil para enviarte la versión que toca.</p></fieldset>
-        <div class="campo"><div class="casilla"><input id="beta-consentimiento" name="consentimiento" type="checkbox" required aria-describedby="beta-consentimiento-error"><label for="beta-consentimiento">Acepto que Keinext guarde mi email para avisarme cuando pueda probarla, como explica la <a href="/privacidad/">Política de privacidad</a>. Puedo darme de baja cuando quiera.</label></div><p id="beta-consentimiento-error" class="error" hidden>Para apuntarte necesitamos tu permiso.</p></div>
-        <div class="trampa" aria-hidden="true"><label for="beta-web">Web</label><input id="beta-web" name="web" type="text" tabindex="-1" autocomplete="off"></div>
-        <div class="campo"><div id="turnstile"></div><p id="beta-reto-error" class="error" hidden>Confirma que no eres un robot y vuelve a pulsar.</p></div>
-        <p id="beta-envio-error" class="error" role="alert" hidden></p>
-        <button class="btn" type="submit">Apuntarme</button>
-      </form>
-      <div id="beta-ok" class="beta-ok" role="status" tabindex="-1" hidden>
-        <img class="beta-ok-ilu" src="assets/confeti.png" alt="" width="104" height="104">
-        <div class="beta-ok-cab"><p class="eti">Lista para probar Keinext</p><p class="beta-ok-t">¡Estás <span class="cita">dentro!</span></p></div>
-        <dl class="beta-ok-datos">
-          <div class="ancho"><dt>Email</dt><dd id="beta-ok-email"></dd></div>
-          <div><dt>Móvil</dt><dd id="beta-ok-movil"></dd></div>
-          <div><dt>Estado</dt><dd><span class="beta-ok-estado">En la lista</span></dd></div>
-        </dl>
-        <p class="beta-ok-pie"><strong>¿Y ahora?</strong> Te escribiremos a ese email en cuanto puedas probar Keinext. Mientras, pásale la web a quien organiza en tu grupo.</p>
-      </div>
+  <section class="cierre" id="cierre" aria-labelledby="t-cierre">
+    <div class="wrap">
+      <h2 id="t-cierre">¿Hacemos planes?</h2>
+      <p class="lead">Descarga Keinext, crea el plan y pasa el enlace a tu grupo.</p>
+      <div class="tiendas">
+        <a class="apple" href="https://apps.apple.com/es/app/id6834369123" data-tienda="ios" data-ubicacion="cierre"><img src="/assets/tiendas/app-store-en.svg" alt="Descárgalo en el App Store" width="144" height="48" loading="lazy"></a>
+        <a class="google" href="https://play.google.com/store/apps/details?id=com.keinext.app" data-tienda="android" data-ubicacion="cierre"><img src="/assets/tiendas/google-play-es.png" alt="Disponible en Google Play" width="155" height="60" loading="lazy"></a>
       </div>
     </div>
+    <div class="marca-gigante" id="marca-gigante" aria-hidden="true"><svg viewBox="0 0 141.8 24"><use href="#logotipo"/></svg></div>
   </section>
 </main>
 
 <footer class="pie">
   <div class="wrap">
-    <div class="pie-arriba">
-      <div class="pie-marca"><a href="#" aria-label="Keinext, inicio"><svg class="logotipo" viewBox="0 0 141.8 24" aria-hidden="true"><use href="#logotipo"/></svg></a><p>Del <span class="cita">¿cuándo podéis?</span> al plan cerrado.</p></div>
-      <nav class="pie-cols" aria-label="Pie de página">
-        <div><p class="pie-t">Síguenos</p><a href="https://www.instagram.com/keinext/" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@keinextapp" rel="noopener">TikTok</a></div>
-        <div><p class="pie-t">Keinext</p><a href="mailto:hola@keinext.com">Contacto</a><a href="/privacidad/">Privacidad</a><a href="/condiciones/">Condiciones</a></div>
-      </nav>
-    </div>
-    <p class="pie-abajo"><small>© 2026 Keinext · Hecho en España con muchos planes pendientes.<br>Keinext™ es una marca solicitada por María Murillo.</small></p>
+    <nav aria-label="Más de Keinext"><a href="https://www.instagram.com/keinext/">Instagram</a><a href="https://www.tiktok.com/@keinextapp">TikTok</a><a href="mailto:hola@keinext.com">Contacto</a><a href="/privacidad/">Privacidad</a><a href="/condiciones/">Condiciones</a><a href="/licencias/">Licencias</a></nav>
+    <p style="align-self:center">© 2026 Keinext · Hecho en España con muchos planes pendientes.</p>
   </div>
 </footer>
 
+<a class="btn pildora descarga" id="pildora" href="#descargar" data-ubicacion="pildora">Descargar Keinext</a>
+
 <script>
-/* Analítica: PostHog (región UE) en modo sin cookies (decisión de María, 10/11/2026). Todo vive en memoria:
-   no guarda nada en el navegador, así que no hace falta banner y cada visita cuenta como nueva. Sin
-   grabaciones de sesión ni encuestas, y respeta «Do Not Track». Nunca se manda el email: solo eventos
-   («ve_seccion», «llega_al_formulario», «faq_abierta», «apuntarse», «apuntarse_error»), las visitas,
-   hasta dónde se baja (al salir) y los clics en enlaces y botones. Mientras falte la clave, no se carga. */
-(() => {
-  const POSTHOG_CLAVE = 'phc_zSgnBWQvMX5LxuQQzSDMrd33fYRT6BxwRUMsK5f3DcCD';
-  const cola = [];
-  window.medir = (evento, datos) => { window.posthog && posthog.__loaded ? posthog.capture(evento, datos) : cola.push([evento, datos]); };
-  if (POSTHOG_CLAVE.startsWith('PENDIENTE')) { window.medir = () => {}; return; }
+{
+document.body.classList.remove('sin-js');
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const ancho = matchMedia('(min-width: 900px)');
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const tramo = (p, a, b) => clamp((p - a) / (b - a));
+const suave = t => 1 - Math.pow(1 - t, 3);
+/* Analítica: PostHog (región UE) sin cookies (persistencia en memoria, sin banner), sin grabaciones ni encuestas,
+   respeta «Do Not Track». Eventos de la landing (docs/2026-11-19-marco-de-medicion.md § 6): ve_seccion, faq_abierta y
+   enlace_tienda_pulsado, más visitas, salida y clics (autocaptura). Ningún dato personal: ya no hay formulario. */
+const POSTHOG_CLAVE = 'phc_zSgnBWQvMX5LxuQQzSDMrd33fYRT6BxwRUMsK5f3DcCD';
+const colaPH = [];
+const medir = (evento, datos) => { window.posthog && posthog.__loaded ? posthog.capture(evento, datos) : colaPH.push([evento, datos]); };
+if (!/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)) { // en local no se mide
   const s = document.createElement('script');
   s.src = 'https://eu-assets.i.posthog.com/static/array.js'; s.async = true;
-  s.onload = () => {
-    posthog.init(POSTHOG_CLAVE, {
-      api_host: 'https://eu.i.posthog.com',
-      persistence: 'memory', person_profiles: 'identified_only',
-      autocapture: true, capture_pageview: true, capture_pageleave: true,
-      disable_session_recording: true, disable_surveys: true, respect_dnt: true,
-      loaded: ph => cola.splice(0).forEach(([e, d]) => ph.capture(e, d)),
-    });
-  };
-  document.head.appendChild(s);
-
-  // Hasta dónde llega la gente: cada sección cuenta una vez por visita, cuando se ve al menos un tercio.
-  const vistas = new IntersectionObserver(entradas => entradas.forEach(en => {
-    if (!en.isIntersecting) return;
-    vistas.unobserve(en.target);
-    const id = en.target.id === 'form-beta' ? null : (en.target.getAttribute('aria-labelledby') || '').replace(/^t-/, '');
-    id ? medir('ve_seccion', { seccion: id }) : medir('llega_al_formulario');
-  }), { threshold: 0.33 });
-  document.querySelectorAll('section[aria-labelledby], #form-beta').forEach(el => vistas.observe(el));
-
-  document.querySelectorAll('.faq details').forEach(d => d.addEventListener('toggle', () => {
-    if (d.open) medir('faq_abierta', { pregunta: d.querySelector('summary').textContent.trim() });
-  }));
-})();
-</script>
-<script>
-document.documentElement.classList.add('js');
-const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-/* Hero: al bajar, el móvil se endereza y crece un poco; las tarjetas flotantes se separan (Revolut) */
-(() => {
-  const escena = document.getElementById('escena');
-  if (!escena || quieto) return;
-  const movil = escena.querySelector('.movil'), f1 = escena.querySelector('.f1'), f2 = escena.querySelector('.f2');
-  let pendiente = false;
-  const pintar = () => {
-    pendiente = false;
-    const p = Math.min(Math.max(scrollY / 600, 0), 1);
-    movil.style.transform = `rotate(${(1 - p) * -4}deg) scale(${0.94 + p * 0.08})`;
-    f1.style.transform = `translate(${-p * 24}px, ${-p * 30}px)`;
-    f2.style.transform = `translate(${p * 24}px, ${p * 20}px)`;
-  };
-  addEventListener('scroll', () => { if (!pendiente) { pendiente = true; requestAnimationFrame(pintar); } }, { passive: true });
-  pintar();
-})();
-
-/* Pantalla de color: la sección mide 4 pantallas; cada cuarto de scroll cambia la palabra */
-(() => {
-  const sec = document.querySelector('.color'), el = document.getElementById('palabra');
-  const puntos = [...sec.querySelectorAll('.puntos i')];
-  const palabras = ['las fechas.', 'el destino.', 'el día a día.', 'la maleta.'];
-  if (quieto) { el.textContent = 'fechas, destino, día a día y maleta.'; return; }
-  let actual = 0, pendiente = false;
-  const pintar = () => {
-    pendiente = false;
-    const r = sec.getBoundingClientRect();
-    const p = Math.min(Math.max(-r.top / (r.height - innerHeight), 0), 0.999);
-    const i = Math.floor(p * palabras.length);
-    if (i !== actual) {
-      actual = i; el.textContent = palabras[i];
-      el.style.animation = 'none'; el.offsetHeight; el.style.animation = '';
-      puntos.forEach((d, k) => d.classList.toggle('on', k === i));
-      sec.classList.toggle('fin', i === palabras.length - 1);
-    }
-  };
-  addEventListener('scroll', () => { if (!pendiente) { pendiente = true; requestAnimationFrame(pintar); } }, { passive: true });
-})();
-
-/* Fases: el progreso del scroll por la sección decide la fase (0-3) y cambia todo a la vez */
-(() => {
-  const sec = document.querySelector('.fases-scroll');
-  if (!sec || quieto) return;
-  const pasos = [...sec.querySelectorAll('.paso')], capas = [...sec.querySelectorAll('.capa')], botones = [...sec.querySelectorAll('.fases-nav button')];
-  const sig = sec.querySelector('.fases-sig'), nombres = ['Invitar', 'Decidir', 'Organizar', 'Preparar'];
-  let actual = 0, pendiente = false;
-  // Lleva el scroll al centro del tramo de la fase n; después de la última, a la sección siguiente
-  const ir = n => {
-    const alto = sec.offsetHeight - innerHeight, arriba = sec.getBoundingClientRect().top + scrollY;
-    scrollTo({ top: n < pasos.length ? arriba + alto * (n + 0.5) / pasos.length : arriba + sec.offsetHeight, behavior: 'smooth' });
-  };
-  botones.forEach((b, k) => b.addEventListener('click', () => ir(k)));
-  sig.addEventListener('click', () => ir(actual + 1));
-  const pintar = () => {
-    pendiente = false;
-    const r = sec.getBoundingClientRect();
-    const p = Math.min(Math.max(-r.top / (r.height - innerHeight), 0), 0.999);
-    const n = Math.floor(p * pasos.length);
-    if (n === actual) return;
-    actual = n;
-    pasos.forEach((el, k) => el.classList.toggle('on', k === n));
-    capas.forEach((el, k) => el.classList.toggle('on', k === n));
-    botones.forEach((el, k) => { el.classList.toggle('hecho', k < n); k === n ? el.setAttribute('aria-current', 'step') : el.removeAttribute('aria-current'); });
-    sig.firstElementChild.textContent = n < pasos.length - 1 ? `Siguiente: ${nombres[n + 1]}` : 'Seguir bajando';
-  };
-  addEventListener('scroll', () => { if (!pendiente) { pendiente = true; requestAnimationFrame(pintar); } }, { passive: true });
-})();
-
-/* Mosaico: cada pieza entra una vez al aparecer */
-(() => {
-  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .25 });
-  document.querySelectorAll('.anima').forEach(el => io.observe(el));
-})();
-/* Barra compacta: entra (300 ms) cuando el CTA del hero queda atrás y no se ve ningún otro CTA */
-(() => {
-  const barra = document.getElementById('barra'), cta = barra.querySelector('.btn');
-  const ctas = [...document.querySelectorAll('main .btn, main form button')];
-  const visibles = new Set(); let pasado = false;
-  const pintar = () => { const v = pasado && visibles.size === 0; barra.classList.toggle('visible', v); barra.setAttribute('aria-hidden', String(!v)); cta.tabIndex = v ? 0 : -1; };
-  const io = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? visibles.add(e.target) : visibles.delete(e.target)); pintar(); });
-  ctas.forEach(c => io.observe(c));
-  new IntersectionObserver(([e]) => { pasado = !e.isIntersecting && e.boundingClientRect.top < 0; pintar(); }).observe(document.querySelector('.hero .cta'));
-  pintar();
-})();
-
-/* Chat del problema: los mensajes entran uno a uno al aparecer */
-(() => {
-  const h = document.querySelector('.chat-hilo'); if (!h) return;
-  new IntersectionObserver(([e], o) => { if (e.isIntersecting) { h.classList.add('in'); o.disconnect(); } }, { threshold: .3 }).observe(h);
-})();
-
-/* Carrusel de planes: la tarjeta del centro al 100 %, las demás bajan al 90 % y se atenúan */
-(() => {
-  const c = document.querySelector('.carrusel'); if (!c || quieto) return;
-  const cards = [...c.children]; let pendiente = false;
-  const pintar = () => { pendiente = false; const centro = c.getBoundingClientRect().left + c.clientWidth / 2;
-    cards.forEach(k => { const r = k.getBoundingClientRect(); const d = Math.min(Math.abs(r.left + r.width / 2 - centro) / r.width, 1);
-      k.style.setProperty('--z', (1 - .1 * d).toFixed(3)); k.style.setProperty('--o', (1 - .35 * d).toFixed(3)); }); };
-  c.addEventListener('scroll', () => { if (!pendiente) { pendiente = true; requestAnimationFrame(pintar); } }, { passive: true });
-  addEventListener('resize', pintar); pintar();
-})();
-
-/* Formulario: valida en el navegador, enseña el error junto a su campo y lo manda a la Edge Function
-   «unirse-a-la-lista» con el token de Cloudflare Turnstile (comprueba que es una persona). La función guarda
-   en Supabase con la service_role; desde la web no se puede escribir ni leer la lista.
-   Claves públicas: la de Supabase (publishable/anon) y la del sitio de Turnstile pueden ir en la web. */
-(() => {
-  const SUPABASE_URL = 'https://lnzmduzlbefkaezpubre.supabase.co';
-  const SUPABASE_CLAVE_PUBLICA = 'sb_publishable_2VrnDUYejWr4kMIlHQJ8AQ_YN3-9458';
-  const TURNSTILE_CLAVE_SITIO = '0x4AAAAAAF7txFYjnA5irclp';
-  const VERSION_TEXTO = 'privacidad-2026-11-10';
-  const f = document.getElementById('form-beta'); if (!f) return;
-  const email = f.elements.email, err = id => document.getElementById(id), boton = f.querySelector('button[type=submit]');
-  const origen = new URLSearchParams(location.search).get('utm_source') || (document.referrer ? new URL(document.referrer).hostname : '');
-  const fallo = texto => { const e = err('beta-envio-error'); e.textContent = texto; e.hidden = false; };
-  let widget = null;
-  window.onTurnstileListo = () => { widget = turnstile.render('#turnstile', { sitekey: TURNSTILE_CLAVE_SITIO, language: 'es', theme: 'light', size: 'flexible' }); };
-  f.addEventListener('submit', async ev => {
-    ev.preventDefault();
-    err('beta-envio-error').hidden = true; err('beta-reto-error').hidden = true;
-    const okE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim()), plat = f.querySelector('input[name=plataforma]:checked'), okC = f.elements.consentimiento.checked;
-    email.setAttribute('aria-invalid', String(!okE));
-    err('beta-email-error').hidden = okE; err('beta-plataforma-error').hidden = !!plat; err('beta-consentimiento-error').hidden = okC;
-    if (!okE) return email.focus(); if (!plat) return f.querySelector('input[name=plataforma]').focus(); if (!okC) return f.elements.consentimiento.focus();
-    if (f.elements.web.value) return; // trampa para bots: una persona no rellena este campo
-    const token = widget !== null && window.turnstile ? turnstile.getResponse(widget) : '';
-    if (!token) { err('beta-reto-error').hidden = false; medir('apuntarse_error', { motivo: 'reto sin completar' }); return; }
-    boton.disabled = true; boton.textContent = 'Apuntándote…';
-    try {
-      const r = await fetch(`${SUPABASE_URL}/functions/v1/unirse-a-la-lista`, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', apikey: SUPABASE_CLAVE_PUBLICA },
-        body: JSON.stringify({ email: email.value.trim(), plataforma: plat.value, consentimiento: true, origen: origen.slice(0, 100), version: VERSION_TEXTO, token })
-      });
-      if (!r.ok) {
-        const d = await r.json().catch(() => ({}));
-        throw new Error(d.error === 'muchas' ? 'Hay mucha gente apuntándose ahora mismo. Prueba en un minuto.'
-          : d.error === 'reto' ? 'No hemos podido comprobar que no eres un robot. Vuelve a intentarlo.'
-          : 'No hemos podido apuntarte. Revisa el email y vuelve a probar.');
-      }
-      medir('apuntarse', { plataforma: plat.value, origen: origen.slice(0, 100) || null });
-      const ok = document.getElementById('beta-ok');
-      document.getElementById('beta-ok-email').textContent = email.value.trim();
-      document.getElementById('beta-ok-movil').textContent = plat.value === 'ios' ? 'iPhone' : 'Android';
-      document.body.classList.add('apuntado');
-      email.blur(); f.hidden = true; ok.hidden = false; ok.focus({ preventScroll: true });
-      // Se centra cuando el teclado del móvil ya se ha cerrado, para que el éxito quede a la vista
-      setTimeout(() => ok.scrollIntoView({ block: 'center', behavior: quieto ? 'auto' : 'smooth' }), 350);
-    } catch (e) {
-      medir('apuntarse_error', { motivo: e instanceof TypeError ? 'conexion' : e.message });
-      fallo(e instanceof TypeError ? 'No hemos podido apuntarte. Revisa tu conexión y vuelve a probar.' : e.message);
-      if (widget !== null && window.turnstile) turnstile.reset(widget);
-    } finally { boton.disabled = false; boton.textContent = 'Apuntarme'; }
+  s.onload = () => posthog.init(POSTHOG_CLAVE, {
+    api_host: 'https://eu.i.posthog.com', persistence: 'memory', person_profiles: 'identified_only',
+    autocapture: true, capture_pageview: true, capture_pageleave: true,
+    disable_session_recording: true, disable_surveys: true, respect_dnt: true,
+    loaded: ph => colaPH.splice(0).forEach(([e, d]) => ph.capture(e, d)),
   });
-})();
+  document.head.appendChild(s);
+  // Hasta dónde se baja: cada sección cuenta una vez por visita, cuando se ve al menos un tercio
+  const vistasPH = new IntersectionObserver(es => es.forEach(en => {
+    if (!en.isIntersecting) return;
+    vistasPH.unobserve(en.target);
+    medir('ve_seccion', { seccion: (en.target.getAttribute('aria-labelledby') || '').replace(/^t-/, '') });
+  }), { threshold: 0.33 });
+  document.querySelectorAll('section[aria-labelledby]').forEach(el => vistasPH.observe(el));
+}
+
+/* Descargar: la tienda que toca según el sistema; en escritorio, al bloque de insignias */
+const ua = navigator.userAgent;
+const tienda = /iPhone|iPad|iPod/.test(ua) ? 'ios' : /Android/.test(ua) ? 'android' : null;
+const url = { ios: 'https://apps.apple.com/es/app/id6834369123', android: 'https://play.google.com/store/apps/details?id=com.keinext.app' };
+/* Si una tienda aún no ha publicado el día que sale la web: pon false. Su insignia se oculta (sin tocar la insignia
+   oficial) y debajo sale «Muy pronto en …» (texto de ux-writer). Los botones «Descargar» de ese sistema llevan a las insignias. */
+const PUBLICADA = { ios: true, android: true };
+const nombreTienda = { ios: 'App Store', android: 'Google Play' };
+document.querySelectorAll('.tiendas').forEach(fila => {
+  const faltan = Object.keys(PUBLICADA).filter(t => !PUBLICADA[t]);
+  faltan.forEach(t => fila.querySelectorAll(`a[data-tienda="${t}"]`).forEach(a => a.remove()));
+  if (faltan.length) fila.insertAdjacentHTML('afterend', `<p class="nota pronto">Muy pronto en ${faltan.map(t => nombreTienda[t]).join(' y ')}.</p>`);
+});
+document.querySelectorAll('.descarga').forEach(a => { if (tienda && PUBLICADA[tienda]) a.href = url[tienda]; });
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[data-tienda], a.descarga');
+  if (a) medir('enlace_tienda_pulsado', { tienda: a.dataset.tienda || tienda || 'ninguna', ubicacion: a.dataset.ubicacion });
+});
+
+/* Hero: la segunda línea cambia palabra a palabra (Owner) y la pantalla del móvil cambia con ella */
+const frases = [
+  ['al viaje cerrado.', 'hito', 'Pantalla «¡Hay plan!» de Keinext: el grupo ya tiene fechas y destino', false],
+  ['a la despedida lista.', 'carmen', 'Plan «Despedida de Carmen» con su portada', false],
+  ['al puente organizado.', 'dia', 'Día a día del «Puente en Lisboa»', true],
+  ['a la maleta hecha.', 'maleta', 'Maleta ordenada por días', true]
+];
+const rota = document.getElementById('rota'), rotaSr = document.getElementById('rota-sr');
+const heroP = document.getElementById('hero-pantalla');
+let fi = 0, reloj = null;
+const pinta = (texto) => {
+  rota.querySelectorAll('span').forEach((s, i) => { s.style.transitionDelay = i * 60 + 'ms'; s.classList.remove('in'); s.classList.add('out'); });
+  setTimeout(() => {
+    rota.innerHTML = texto.split(' ').map(w => `<span>${w}</span>`).join(' ');
+    requestAnimationFrame(() => requestAnimationFrame(() => rota.querySelectorAll('span').forEach((s, i) => { s.style.transitionDelay = i * 90 + 'ms'; s.classList.add('in'); })));
+  }, 420);
+};
+const pantallaHero = ([, img, alt, barra]) => {
+  const nueva = document.createElement('div');
+  nueva.style.cssText = 'position:absolute;inset:0;opacity:0;transition:opacity .6s ease .35s';
+  nueva.innerHTML = (barra ? '<span class="barra-ios" aria-hidden="true">9:41</span>' : '') + `<img ${barra ? 'class="conbarra"' : ''} src="/assets/pantallas/${img}.jpg" alt="${alt}">`;
+  heroP.appendChild(nueva);
+  requestAnimationFrame(() => requestAnimationFrame(() => { nueva.style.opacity = 1; }));
+  setTimeout(() => { while (heroP.children.length > 1) heroP.firstElementChild.remove(); }, 1100);
+};
+const siguiente = () => { fi = (fi + 1) % frases.length; pinta(frases[fi][0]); pantallaHero(frases[fi]); };
+const pausa = document.getElementById('pausa');
+const icoPausa = '<rect x="3" y="2" width="3.5" height="12" rx="1"/><rect x="9.5" y="2" width="3.5" height="12" rx="1"/>', icoSeguir = '<path d="M4 2.5v11a1 1 0 0 0 1.5.86l9-5.5a1 1 0 0 0 0-1.72l-9-5.5A1 1 0 0 0 4 2.5z"/>';
+const arranca = () => { pausa.querySelector('svg').innerHTML = icoPausa; reloj = setInterval(siguiente, 3200); pausa.setAttribute('aria-label', 'Pausar la animación del titular'); };
+const para = () => { pausa.querySelector('svg').innerHTML = icoSeguir; clearInterval(reloj); reloj = null; pausa.setAttribute('aria-label', 'Reanudar la animación del titular'); };
+if (quieto) pausa.hidden = true; else arranca();
+pausa.addEventListener('click', () => reloj ? para() : arranca());
+
+/* Texto que se tiñe palabra a palabra (Ctrl) */
+const tinta = document.querySelector('.tinta');
+const cuenta = document.getElementById('cuenta');
+const palabras = [...tinta.querySelectorAll('.w')];
+
+/* Escenas con scroll: progreso 0–1 de cada pista fija */
+const prog = el => { const r = el.getBoundingClientRect(); return clamp(-r.top / Math.max(1, r.height - innerHeight)); };
+
+/* Puerta (Tinker) */
+const puerta = document.getElementById('puerta');
+const pm = puerta.querySelector('.movil'), pk = puerta.querySelector('.keinext'), pc = puerta.querySelector('.chat');
+const pf = puerta.querySelector('.fondo'), pt = puerta.querySelector('.despues'), pa = puerta.querySelector('.antes');
+const sueltas = [...puerta.querySelectorAll('.suelta')];
+const destinos = [[-1.25, -0.9, 1], [1.2, -0.55, .85], [-1.1, 0.6, .9], [1.25, 0.75, 1]];
+const escenaPuerta = p => {
+  const escr = ancho.matches;
+  const w = pm.offsetWidth, h = pm.offsetHeight;
+  const a = suave(tramo(p, .02, .25)), b = suave(tramo(p, .4, .7));
+  /* Móvil: el móvil va debajo del texto más alto de los dos y se encoge lo justo para caber entero. Escritorio: a la derecha */
+  const fondoTexto = Math.max(pa.offsetTop + pa.offsetHeight, pt.offsetTop + pt.offsetHeight) + 24;
+  const cabe = escr ? 1 : Math.min(1, (innerHeight - fondoTexto - 16) / h);
+  const dx = escr ? innerWidth * .2 : 0;
+  const dy = escr ? 0 : fondoTexto + h * cabe / 2 - innerHeight / 2;
+  const entra = (1 - suave(tramo(p, 0, .12))) * 80;
+  const zoom = escr ? 1 + b * .08 : cabe;
+  pm.style.transform = `translate(${dx}px, ${dy + entra}px) scale(${zoom})`;
+  /* Escritorio: los mensajes sueltos salen por la derecha del móvil, lejos del texto */
+  sueltas.forEach((s, i) => {
+    const sw = s.offsetWidth, sh = s.offsetHeight;
+    const sal = tramo(p, .3 + i * .03, .5 + i * .03);
+    const ys = [-.75, -.25, .25, .75][i] * h * .45;
+    const extra = [0, 48, 0, 48][i];
+    let x = dx + (w / 2 + sw / 2 + 24 + extra) * a * (1 + sal * .5);
+    x = Math.min(x, innerWidth / 2 - sw / 2 - 16);
+    s.style.transform = `translate(${x - sw / 2}px, ${ys - sh / 2}px) scale(${(.7 + .3 * a) * (1 + sal * .4)})`;
+    s.style.opacity = a * (1 - sal);
+    s.style.left = '50%'; s.style.top = '50%';
+  });
+  pk.style.opacity = tramo(p, .45, .6);
+  pc.style.opacity = 1 - tramo(p, .45, .6);
+  pf.style.opacity = tramo(p, .42, .62);
+  pa.style.opacity = 1 - tramo(p, .36, .48);
+  pt.style.opacity = tramo(p, .6, .75);
+  const sube = v => escr ? `0 calc(-50% + ${v}px)` : `0 ${v}px`;
+  pa.style.translate = sube(-tramo(p, .36, .48) * 24);
+  pt.style.translate = sube((1 - tramo(p, .6, .78)) * 24);
+};
+
+/* Funcionalidades: escena fija en escritorio (Kiosk + Skydive), marcos en móvil */
+const rasgos = document.getElementById('rasgos');
+const arts = [...rasgos.querySelectorAll('.rasgo')];
+const indice = document.getElementById('indice'), textos = document.getElementById('textos');
+indice.innerHTML = arts.map(a => `<li><button type="button">${a.querySelector('h3').textContent}</button><div class="desc"><p>${a.querySelector('.txt p').textContent}</p></div></li>`).join('');
+[...indice.querySelectorAll('button')].forEach((b, i) => b.addEventListener('click', () => { const pista = rasgos.querySelector('.pista'); const alto = pista.offsetHeight - innerHeight; scrollTo({ top: pista.getBoundingClientRect().top + scrollY + alto * (i + .15) / arts.length, behavior: quieto ? 'auto' : 'smooth' }); }));
+const lis = [...indice.children];
+let txts = [];
+let rActivo = -1;
+const activa = i => {
+  if (i === rActivo) return; rActivo = i;
+  arts.forEach((a, k) => a.classList.toggle('on', k === i));
+  lis.forEach((l, k) => l.classList.toggle('on', k === i));
+  txts.forEach((t, k) => t.classList.toggle('on', k === i));
+};
+/* En móvil, cada marco anima sus capas al entrar */
+/* Móvil: carrusel tipo historias (segmentos arriba, flechas abajo, avance solo cada 5 s mientras se ve; tocar lo para) */
+const lista = document.getElementById('lista-rasgos'), segs = document.getElementById('segs');
+const numR = document.getElementById('num-rasgo'), ant = document.getElementById('ant'), sig = document.getElementById('sig');
+segs.innerHTML = arts.map(() => '<i></i>').join('');
+const segsI = [...segs.children];
+let cActivo = -1, autoplay = !quieto, relojC = null, aLaVista = false;
+const marcaC = i => {
+  if (i === cActivo) return; cActivo = i;
+  arts.forEach((a, k) => a.classList.toggle('on', k === i));
+  segsI.forEach((s, k) => { s.classList.toggle('on', k === i); s.classList.toggle('hecho', k < i); });
+  numR.textContent = `${i + 1} de ${arts.length}`;
+  document.getElementById('vivo-rasgo').textContent = `${i + 1} de ${arts.length}: ${arts[i].querySelector('h3').textContent}`;
+  ant.disabled = i === 0; sig.disabled = i === arts.length - 1;
+  segs.classList.remove('corre'); void segs.offsetWidth; if (autoplay && aLaVista) segs.classList.add('corre');
+};
+/* El paso de tarjeta lo anima la página (no el «smooth» del navegador, que con el ajuste a tarjeta se puede quedar a medias en Safari) */
+let animC = null;
+const irC = i => {
+  const a = arts[Math.max(0, Math.min(arts.length - 1, i))];
+  const destino = a.offsetLeft - lista.offsetLeft - parseFloat(getComputedStyle(lista).paddingLeft);
+  cancelAnimationFrame(animC);
+  if (quieto) { lista.scrollLeft = destino; return; }
+  const desde = lista.scrollLeft, t0 = performance.now(), dur = 520;
+  lista.style.scrollSnapType = 'none';
+  const paso = t => { const k = Math.min(1, (t - t0) / dur); lista.scrollLeft = desde + (destino - desde) * suave(k); if (k < 1) animC = requestAnimationFrame(paso); else lista.style.scrollSnapType = ''; };
+  animC = requestAnimationFrame(paso);
+};
+const enCarrusel = () => !rasgos.classList.contains('fijo');
+const obsC = new IntersectionObserver(es => es.forEach(e => { if (enCarrusel() && e.isIntersecting) marcaC(arts.indexOf(e.target)); }), { root: lista, threshold: .6 });
+arts.forEach(a => obsC.observe(a));
+/* Tocar o deslizar solo pausa: a los 4 s sin tocar, vuelve a pasar sola (antes se paraba para siempre con cualquier toque, también al bajar la página) */
+let reanudaC = null;
+const paraAuto = () => { clearInterval(relojC); clearTimeout(reanudaC); segs.classList.remove('corre'); if (quieto) return; reanudaC = setTimeout(() => { if (aLaVista) { segs.classList.remove('corre'); void segs.offsetWidth; segs.classList.add('corre'); arrancaC(); } }, 4000); };
+const tic = () => { if (!enCarrusel() || !aLaVista) return; irC(cActivo >= arts.length - 1 ? 0 : cActivo + 1); };
+const arrancaC = () => { clearInterval(relojC); if (autoplay) relojC = setInterval(tic, 5000); };
+new IntersectionObserver(es => { aLaVista = es[0].isIntersecting; if (aLaVista && autoplay) { segs.classList.add('corre'); arrancaC(); } else { clearInterval(relojC); segs.classList.remove('corre'); } }, { threshold: .3 }).observe(lista);
+['touchstart', 'pointerdown', 'wheel', 'keydown'].forEach(ev => lista.addEventListener(ev, paraAuto, { passive: true }));
+ant.addEventListener('click', () => { paraAuto(); irC(cActivo - 1); });
+sig.addEventListener('click', () => { paraAuto(); irC(cActivo + 1); });
+
+/* Pensada para el grupo: tarjetas que se apilan (Ctrl) */
+const grupo = document.getElementById('grupo');
+const cartas = [...grupo.querySelectorAll('.carta')];
+const escenaGrupo = p => {
+  const n = cartas.length, t = p * (n - .2);
+  cartas.forEach((c, i) => {
+    const llega = suave(clamp(t - i + 1));
+    const tapada = clamp(t - i - .2);
+    const y = (1 - llega) * innerHeight * .8 + i * 16;
+    c.style.transform = `translateY(${y}px) scale(${1 - Math.min(tapada, n - 1 - i) * .04})`;
+    c.style.opacity = i === 0 ? 1 : clamp(llega * 3);
+  });
+  cartas.forEach((c, i) => c.classList.toggle('on', t > i - .3));
+};
+
+/* Tipos de viaje: rueda (Ctrl) */
+const tipos = document.getElementById('tipos');
+const items = [...tipos.querySelectorAll('.rueda li')];
+const fotosTipos = document.getElementById('fotos-tipos');
+fotosTipos.innerHTML = items.map(li => `<img src="${li.querySelector('img').getAttribute('src')}" alt="" loading="lazy">`).join('');
+const fts = [...fotosTipos.children];
+const escenaTipos = p => {
+  const c = p * (items.length - 1);
+  items.forEach((li, i) => {
+    const d = i - c;
+    li.style.transform = `translateY(${d * 60}px) rotateX(${-d * 22}deg)`;
+    li.style.opacity = clamp(1 - Math.abs(d) * .42, .08);
+    li.style.color = Math.abs(d) < .5 ? 'var(--text)' : 'var(--text-3)';
+  });
+  const k = Math.round(c);
+  fts.forEach((f, i) => f.classList.toggle('on', i === k));
+};
+
+/* Cierre: la palabra de marca sube desde abajo (Kiosk y Tinker) */
+const marca = document.getElementById('marca-gigante'), cierre = document.getElementById('cierre');
+const pild = document.getElementById('pildora'), hero = document.querySelector('.hero');
+const barra = document.querySelector('.barra');
+let ultimaY = scrollY, modoBaja = true;
+const esc = hero.querySelector('.escenario');
+
+const altoMazo = () => { const mazo = grupo.querySelector('.mazo'); mazo.style.height = grupo.classList.contains('fijo') ? (Math.max(...cartas.map(c => c.offsetHeight)) + 16 * (cartas.length - 1)) + 'px' : ''; };
+/* Modo: escenas fijas solo con movimiento; las de funcionalidades, solo en escritorio */
+const modo = () => {
+  const mov = !quieto;
+  puerta.style.height = mov ? '' : 'auto';
+  puerta.querySelector('.fijo').style.position = mov ? '' : 'relative';
+  if (!mov) { pk.style.opacity = 0; pf.style.opacity = 0; sueltas.forEach(s => s.hidden = true); puerta.querySelector('.fijo').style.cssText += ';height:auto;padding:64px 16px;gap:32px;display:flex;flex-direction:column'; pa.style.cssText = 'position:relative;inset:auto;opacity:1'; pt.style.cssText = 'position:relative;inset:auto;opacity:1;color:var(--text)'; pt.querySelector('p').style.color = 'var(--text-2)'; puerta.querySelector('.fijo').append(pm); }
+  const fijoR = mov && ancho.matches;
+  rasgos.classList.toggle('fijo', fijoR);
+  rasgos.style.setProperty('--n', arts.length);
+  textos.innerHTML = '';
+  txts = [...textos.children]; rActivo = -1;
+  if (fijoR) activa(0); else { arts.forEach(a => a.classList.remove('on')); cActivo = -1; marcaC(0); }
+  grupo.classList.toggle('fijo', mov); grupo.style.setProperty('--n', cartas.length);
+  altoMazo();
+  if (!mov) cartas.forEach(c => { c.style.transform = ''; c.style.opacity = ''; c.classList.add('on'); });
+  tipos.classList.toggle('fijo', mov && ancho.matches); tipos.style.setProperty('--n', items.length);
+  const ruedaEl = tipos.querySelector('.rueda');
+  ruedaEl.querySelectorAll('.copia').forEach(c => c.remove());
+  const cinta = mov && !ancho.matches;
+  ruedaEl.classList.toggle('corre', cinta);
+  if (cinta) items.forEach(li => { const c = li.cloneNode(true); c.classList.add('copia'); c.setAttribute('aria-hidden', 'true'); ruedaEl.append(c); });
+  if (!tipos.classList.contains('fijo')) items.forEach(li => { li.style.transform = ''; li.style.opacity = ''; li.style.color = ''; });
+  if (!mov) items.forEach(li => { li.style.transform = ''; li.style.opacity = ''; li.style.color = ''; });
+  if (!mov) marca.style.translate = '0 0';
+};
+modo();
+ancho.addEventListener('change', modo);
+
+let pendiente = false;
+const pinta1 = () => {
+  pendiente = false;
+  const vh = innerHeight;
+  const r = tinta.getBoundingClientRect();
+  const rp = puerta.getBoundingClientRect();
+  const pt2 = clamp((vh - rp.top) / (vh * 1.25));
+  const hasta = quieto ? palabras.length : Math.round(pt2 * 1.3 * palabras.length);
+  cuenta.textContent = quieto ? 300 : Math.round(300 * clamp(pt2 * 1.6));
+  palabras.forEach((w, i) => w.classList.toggle('on', i < hasta));
+  const baja = scrollY > ultimaY + 2, sube = scrollY < ultimaY - 2;
+  const enMedio = hero.getBoundingClientRect().bottom < 0 && cierre.getBoundingClientRect().top > vh;
+  if (baja || sube) modoBaja = baja;
+  ultimaY = scrollY;
+  const pildora = !ancho.matches && enMedio && modoBaja;
+  pild.classList.toggle('ver', pildora);
+  barra.classList.toggle('oculta', pildora);
+  if (quieto) return;
+  /* El panel del hero se abre a todo el ancho mientras sube hacia el centro de la pantalla */
+  esc.style.setProperty('--k', (1 - suave(clamp(scrollY / (vh * .75)))).toFixed(3));
+  escenaPuerta(prog(puerta));
+  if (rasgos.classList.contains('fijo')) { const pr = prog(rasgos.querySelector('.pista')) * arts.length; const i = Math.min(arts.length - 1, Math.floor(pr)); activa(i); lis[i].style.setProperty('--pr', Math.min(1, pr - i).toFixed(3)); }
+  escenaGrupo(prog(grupo.querySelector('.pista')));
+  document.querySelectorAll('.sigue').forEach(b => b.classList.toggle('fuera', prog(b.closest('.pista')) > .9));
+  if (tipos.classList.contains('fijo')) escenaTipos(prog(tipos.querySelector('.pista')));
+  const rc = cierre.getBoundingClientRect();
+  marca.style.translate = `0 ${30 * (1 - clamp((vh - rc.top) / rc.height))}%`;
+};
+addEventListener('scroll', () => { if (!pendiente) { pendiente = true; requestAnimationFrame(pinta1); } }, { passive: true });
+addEventListener('resize', () => { altoMazo(); pinta1(); });
+pinta1();
+
+/* Cinta de tipos de viaje en móvil: avanza sola moviendo el scroll y se puede deslizar a mano */
+{
+  const cintaEl = tipos.querySelector('.rueda');
+  let tocando = false, reanuda = null, visible = false;
+  new IntersectionObserver(es => { visible = es[0].isIntersecting; }).observe(cintaEl);
+  const para = () => { tocando = true; clearTimeout(reanuda); };
+  const sigue = () => { clearTimeout(reanuda); reanuda = setTimeout(() => { tocando = false; }, 2500); };
+  cintaEl.addEventListener('touchstart', para, { passive: true });
+  cintaEl.addEventListener('pointerdown', para);
+  cintaEl.addEventListener('touchend', sigue, { passive: true });
+  cintaEl.addEventListener('pointerup', sigue);
+  cintaEl.addEventListener('wheel', () => { para(); sigue(); }, { passive: true });
+  let acum = 0;
+  const paso = () => {
+    if (cintaEl.classList.contains('corre')) {
+      const mitad = cintaEl.scrollWidth / 2;
+      if (visible && !tocando) { acum += .5; if (acum >= 1) { cintaEl.scrollLeft += Math.floor(acum); acum -= Math.floor(acum); } }
+      if (cintaEl.scrollLeft >= mitad) cintaEl.scrollLeft -= mitad;
+    }
+    requestAnimationFrame(paso);
+  };
+  requestAnimationFrame(paso);
+}
+document.querySelectorAll('.sigue').forEach(b => b.addEventListener('click', () => scrollBy({ top: innerHeight * parseFloat(b.dataset.paso), behavior: quieto ? 'auto' : 'smooth' })));
+document.querySelectorAll('.faq details').forEach(d => d.addEventListener('toggle', () => { if (d.open) medir('faq_abierta', { pregunta: d.querySelector('summary').textContent }); }));
+}
 </script>
-<!-- Cloudflare Turnstile: comprueba que quien se apunta es una persona (sin cookies de seguimiento) -->
-<script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=onTurnstileListo" async defer></script>
 </body>
 </html>
