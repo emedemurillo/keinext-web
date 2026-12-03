@@ -2,15 +2,17 @@
 
 > Keinext es una app móvil (iPhone y Android), en español de España, para que grupos de amigos decidan y organicen juntos viajes, despedidas y escapadas. Sustituye las encuestas de WhatsApp, los documentos compartidos y las capturas de reservas por un tablón oficial del plan.
 
-Estado: en desarrollo; la beta será para iPhone y Android. Ahora mismo no tiene coste. Lista de espera en https://keinext.com/#unirse
+Estado: disponible para iPhone (App Store) y Android (Google Play), versión 1.2.0. Ahora mismo no tiene coste.
 
 ## Qué hace
 - Crear un plan e invitar al grupo con un enlace (por WhatsApp, por ejemplo).
 - Votar fechas y después destino, con fecha de cierre de la votación, desempate y sorteo.
 - Votar desde la pantalla de Inicio sin entrar en el plan.
-- Montar el día a día con actividades, reservas y adjuntos; quien organiza aprueba o deshace los cambios que propone el grupo.
-- Preparar la maleta de cada persona.
+- Confirmar quién viene (¿Vienes?) cuando hay fechas.
+- Montar el día a día con actividades, reservas y archivos; quien organiza aprueba o deshace los cambios que propone el grupo.
+- Preparar la maleta de cada persona, por días o por tipo.
 - Ver el plan por enlace sin cuenta y consultarlo sin conexión.
+- Informar de un problema desde el plan.
 
 ## En qué se diferencia
 - Se centra en el «antes» del plan: ponerse de acuerdo y cerrar decisiones, por fases (decidir, organizar, preparar).
@@ -18,10 +20,12 @@ Estado: en desarrollo; la beta será para iPhone y Android. Ahora mismo no tiene
 - Repartir gastos llegará más adelante; hoy se puede apuntar el precio de cada reserva y cómo se paga.
 
 ## Para quién
-Grupos de 2 a unas 30 personas en España, sobre todo de 18 a 35 años, y en especial quien organiza el plan.
+Grupos de amigos en España, de dos personas a treinta o más, sobre todo de 18 a 35 años, y en especial quien organiza el plan.
 
 ## Enlaces
 - Web: https://keinext.com/
+- App Store: https://apps.apple.com/es/app/id6834369123
+- Google Play: https://play.google.com/store/apps/details?id=com.keinext.app
 - Privacidad: https://keinext.com/privacidad/
 - Condiciones: https://keinext.com/condiciones/
 - Contacto: hola@keinext.com
