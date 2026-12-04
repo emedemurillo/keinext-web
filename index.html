@@ -754,7 +754,7 @@ const tienda = /iPhone|iPad|iPod/.test(ua) ? 'ios' : /Android/.test(ua) ? 'andro
 const url = { ios: 'https://apps.apple.com/es/app/id6834369123', android: 'https://play.google.com/store/apps/details?id=com.keinext.app' };
 /* Si una tienda aún no ha publicado el día que sale la web: pon false. Su insignia se oculta (sin tocar la insignia
    oficial) y debajo sale «Muy pronto en …» (texto de ux-writer). Los botones «Descargar» de ese sistema llevan a las insignias. */
-const PUBLICADA = { ios: false, android: true }; // 03/12: Apple aprobada pero aún sin ficha visible (404); volver a true cuando abra
+const PUBLICADA = { ios: true, android: true }; // 04/12: las dos tiendas con ficha visible
 const nombreTienda = { ios: 'App Store', android: 'Google Play' };
 document.querySelectorAll('.tiendas').forEach(fila => {
   const faltan = Object.keys(PUBLICADA).filter(t => !PUBLICADA[t]);
